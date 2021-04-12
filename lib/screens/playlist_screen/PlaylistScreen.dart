@@ -1,18 +1,25 @@
 import 'package:flutter/material.dart';
+import 'package:flutter_easyloading/flutter_easyloading.dart';
+import 'package:mobile/api_bloc/get_categories_bloc.dart';
 import 'package:mobile/api_bloc/get_playlist_bloc.dart';
-import 'package:mobile/api_bloc/update_playlist_bloc.dart';
+import 'package:mobile/local_database_guest_user/injection_container.dart';
 import 'package:mobile/models/playlist/playlist_response.dart';
 import 'package:mobile/models/playlist/update_response.dart';
+import 'package:mobile/repositories/DBRepositories.dart';
 import 'package:mobile/repositories/Repositories.dart';
-import 'package:mobile/screens/playlist_screen/widgets/vlc_player_widget.dart';
 import 'package:mobile/theme/Colors.dart' as Style;
+import 'package:mobile/utilities/PermissionUtil.dart';
+import 'package:mobile/utilities/StringConstants.dart';
 import 'package:mobile/utilities/constants.dart';
+import 'package:permission_handler/permission_handler.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
+import 'AddPlaylistScreen.dart';
 import 'widgets/input_edittext_field.dart';
 
 class PlaylistScreen extends StatefulWidget {
   final BuildContext context;
+
   PlaylistScreen({Key key, this.context}) : super(key: key);
 
   @override
@@ -25,23 +32,30 @@ class _PlaylistScreenState extends State<PlaylistScreen> {
 
   String token;
   String playlistName, playlistUrl;
+  PlayListBloc playListBloc;
+  final Repositories _repositories = Repositories();
 
   @override
   void initState() {
-    // TODO: implement initState
     super.initState();
+    playListBloc = getPlaylistBloc;
+
     prefs.then((value) {
       token = value.getString(Constants.USER_TOKEN);
-      getPlaylistBloc..getPlayList(token);
+      fetchData();
     }).catchError((onError) {
       Constants.showToast(context, "You need to login to perform this action.");
     });
   }
 
+  void fetchData() {
+    playListBloc.getPlayList(token);
+  }
+
   @override
   void dispose() {
     // TODO: implement dispose
-    getPlaylistBloc..drainStream();
+    playListBloc.drainStream();
     super.dispose();
   }
 
@@ -72,7 +86,7 @@ class _PlaylistScreenState extends State<PlaylistScreen> {
         ),
       ),
       body: StreamBuilder<PlayListResponse>(
-        stream: getPlaylistBloc.subject.stream,
+        stream: playListBloc.subject.stream,
         builder: (context, AsyncSnapshot<PlayListResponse> snapshot) {
           if (snapshot.hasData) {
             if (snapshot.data.error != null && snapshot.data.error.length > 0) {
@@ -115,7 +129,22 @@ class _PlaylistScreenState extends State<PlaylistScreen> {
     );
   }
 
-  Future<void> _showAddPlaylistDialog({Lists list}) async {
+  Future<void> _showAddPlaylistDialog({PlayListModel list}) async {
+    if (token == null) {
+      return Navigator.of(context)
+          .push(
+        MaterialPageRoute(
+          builder: (BuildContext context) => AddPlaylistScreen(
+            isUpdate: list != null,
+            model: list,
+            isfromHome: false,
+          ),
+        ),
+      )
+          .then((_) {
+        fetchData();
+      });
+    }
     if (list != null) {
       this.playlistName = list.listName;
       this.playlistUrl = list.listUrl;
@@ -190,7 +219,7 @@ class _PlaylistScreenState extends State<PlaylistScreen> {
     );
   }
 
-  Future<void> _showDeleteWarningDialog(Lists list) async {
+  Future<void> _showDeleteWarningDialog(PlayListModel list) async {
     return showDialog<void>(
       context: context,
       barrierDismissible: false,
@@ -224,7 +253,7 @@ class _PlaylistScreenState extends State<PlaylistScreen> {
     );
   }
 
-  Future<void> _showOptionsPlaylistDialog(Lists list) async {
+  Future<void> _showOptionsPlaylistDialog(PlayListModel list) async {
     return showDialog<void>(
       context: context,
       barrierDismissible: false,
@@ -240,7 +269,11 @@ class _PlaylistScreenState extends State<PlaylistScreen> {
           content: SingleChildScrollView(
             child: ListBody(
               children: <Widget>[
-                RaisedButton(
+                ElevatedButton(
+                  style: ElevatedButton.styleFrom(
+                    primary: Colors.orange, // background
+                    onPrimary: Colors.white, // foreground
+                  ),
                   child: Text("EDIT"),
                   onPressed: () {
                     Navigator.of(context).pop();
@@ -250,30 +283,60 @@ class _PlaylistScreenState extends State<PlaylistScreen> {
                 SizedBox(
                   height: 16,
                 ),
-                RaisedButton(
-                  child: Text("REFRESH"),
-                  onPressed: () async {
-                    _onLoading();
-                    final Repositories _repositories = Repositories();
-                    UpdateResponse response = await _repositories.getPlaylistRefresh(token, list.listId);
-                    if (response != null) {
-                      if (response.error != null && response.error.length > 0) {
-                        Constants.showToast(context, "Something went wrong, please try again later");
+                if (list.listUrl.startsWith("https://") ||
+                    list.listUrl.startsWith("http://")) ...[
+                  ElevatedButton(
+                    style: ElevatedButton.styleFrom(
+                      primary: Colors.orange, // background
+                      onPrimary: Colors.white, // foreground
+                    ),
+                    child: Text("REFRESH"),
+                    onPressed: () async {
+                      Navigator.of(context).pop();
+
+                      if (token == null) {
+                        if (await PermissionUtil.getPermissionStatus(
+                            Permission.storage)) {
+                          refreshPlaylist(list);
+                        } else {
+                          bool result =
+                              await PermissionUtil.getStoragePermission(
+                                  context: context);
+                          if (result) {
+                            refreshPlaylist(list);
+                          }
+                        }
                       } else {
-                        Constants.showToast(context, "Refreshed successfully");
+                        UpdateResponse response = await _repositories
+                            .getPlaylistRefresh(token, list.listId);
+                        if (response != null) {
+                          if (response.error != null &&
+                              response.error.length > 0) {
+                            Constants.showToast(context,
+                                "Something went wrong, please try again later");
+                          } else {
+                            refreshSuccessToast(context);
+                          }
+                        } else {
+                          Constants.showToast(context,
+                              "Something went wrong, please try again later");
+                        }
                       }
-                    } else {
-                      Constants.showToast(context, "Something went wrong, please try again later");
-                    }
-                    // getPlaylistBloc..drainStream();
-                    // getPlaylistBloc.getPlayList(token);
-                    _onHideLoading();
-                  },
-                ),
+
+                      // getPlaylistBloc..drainStream();
+                      // getPlaylistBloc.getPlayList(token);
+                      // _onHideLoading();
+                    },
+                  )
+                ],
                 SizedBox(
                   height: 16,
                 ),
-                RaisedButton(
+                ElevatedButton(
+                  style: ElevatedButton.styleFrom(
+                    primary: Colors.orange, // background
+                    onPrimary: Colors.white, // foreground
+                  ),
                   child: Text("DELETE"),
                   onPressed: () {
                     Navigator.of(context).pop();
@@ -301,6 +364,10 @@ class _PlaylistScreenState extends State<PlaylistScreen> {
     );
   }
 
+  void refreshSuccessToast(BuildContext context) {
+    Constants.showToast(context, StringConstants.REFRESH_SUCCESS);
+  }
+
   Widget _buildLoadingWidget() {
     return Center(
       child: Column(
@@ -322,22 +389,21 @@ class _PlaylistScreenState extends State<PlaylistScreen> {
 
   void _addPlayList() async {
     if (playlistName.isEmpty) {
-      Constants.showToast(context, "Name field is required!");
+      Constants.showToast(context, StringConstants.ERROR_NAME_EMPTY);
     } else if (playlistUrl.isEmpty) {
-      Constants.showToast(context, "Url field is required!");
+      Constants.showToast(context, StringConstants.ERROR_URL_EMPTY);
     } else {
       _onLoading();
-      Repositories repositories = new Repositories();
-      repositories
+      _repositories
           .getPlaylistAdd(token, playlistName, playlistUrl)
           .then((value) {
         if (value != null &&
             value.update != null &&
             value.update.status != null &&
             value.update.status == "success") {
-          getPlaylistBloc..getPlayList(token);
+          fetchData();
           Navigator.of(context).pop();
-          Constants.showToast(context, "Playlist added successfully!");
+          Constants.showToast(context, StringConstants.ADD_SUCCESS);
           setState(() {});
           _onHideLoading();
         } else {
@@ -352,7 +418,7 @@ class _PlaylistScreenState extends State<PlaylistScreen> {
     }
   }
 
-  void _editPlayList(Lists list) async {
+  void _editPlayList(PlayListModel list) async {
     if (playlistName.isEmpty) {
       Constants.showToast(context, "Name field is required!");
     } else if (playlistUrl.isEmpty) {
@@ -367,7 +433,7 @@ class _PlaylistScreenState extends State<PlaylistScreen> {
             value.update != null &&
             value.update.status != null &&
             value.update.status == "success") {
-          getPlaylistBloc..getPlayList(token);
+          fetchData();
           Navigator.of(context).pop();
           Constants.showToast(context, "Playlist update successfully!");
           setState(() {});
@@ -384,19 +450,32 @@ class _PlaylistScreenState extends State<PlaylistScreen> {
     }
   }
 
-  void _deletePlayList(Lists list) async {
+  void _deletePlayList(PlayListModel list) async {
     _onLoading();
     Repositories repositories = new Repositories();
-    repositories.getPlaylistDelete(token, list.listId).then((value) {
+    repositories.getPlaylistDelete(token, list.listId).then((value) async {
       if (value != null &&
           value.update != null &&
           value.update.status != null &&
           value.update.status == "success") {
-        getPlaylistBloc..getPlayList(token);
+        bool isListEmpty = await playListBloc.getPlayList(token);
         Navigator.of(context).pop();
-        Constants.showToast(context, "Playlist delete successfully!");
-        setState(() {});
-        _onHideLoading();
+        if (token == null && isListEmpty) {
+          _onHideLoading();
+          Navigator.pushAndRemoveUntil(
+              context,
+              MaterialPageRoute(
+                builder: (context) => AddPlaylistScreen(
+                  model: list,
+                  isfromHome: true,
+                ),
+              ),
+              ModalRoute.withName("/"));
+        } else {
+          Constants.showToast(context, "Playlist delete successfully!");
+          setState(() {});
+          _onHideLoading();
+        }
       } else {
         Constants.showToast(context, "Something went wrong, Please try again!");
         _onHideLoading();
@@ -432,6 +511,52 @@ class _PlaylistScreenState extends State<PlaylistScreen> {
 
   void _onHideLoading() {
     Navigator.pop(_scaffoldKey.currentState.context);
+  }
+
+  Future<void> refreshPlaylist(PlayListModel playListModel) async {
+    String path = "";
+    EasyLoading.show(status: 'loading...');
+    try {
+      path = await _repositories.saveLocalPlayList(playListModel.listUrl);
+      if (path.isNotEmpty) {
+        await _repositories
+            .deletePlayList(int.parse(playListModel.listId))
+            .then(
+          (value) {
+            ComputeClassForRefreshList classForRefreshList =
+                ComputeClassForRefreshList(
+                    filePath: path,
+                    playListName: playListModel.listName,
+                    playListUrl: playListModel.listUrl);
+            return _repositories
+                .insertPlayListDataIntoDBCompute(classForRefreshList)
+                .then(
+              (value) async {
+                print(" repositories::::: playlist insertion done");
+
+                await EasyLoading.dismiss();
+                // we are refreshing data for guest users only !!!
+
+                refreshSuccessToast(context);
+                fetchData();
+                categoriesBloc..getCategories(token);
+              },
+            );
+          },
+        );
+      } else {
+        Constants.showToast(context, StringConstants.ERROR_DOWNLOADING);
+      }
+    } catch (e) {
+      DBRepositories localDB = sl();
+      await localDB.deletePlayLists(await localDB.fetchLastPlayListIt());
+      await EasyLoading.dismiss();
+      Constants.showToast(context, StringConstants.ERROR_DOWNLOADING);
+    }
+  }
+
+  void hideDIalog() {
+    _onHideLoading();
   }
 }
 

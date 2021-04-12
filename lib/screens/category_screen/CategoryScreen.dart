@@ -1,13 +1,11 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_search_bar/flutter_search_bar.dart';
-import 'package:mobile/api_bloc/get_categories_bloc.dart';
 import 'package:mobile/models/categories/categories.dart';
-import 'package:mobile/models/categories/category_response.dart';
 import 'package:mobile/repositories/Repositories.dart';
 import 'package:mobile/theme/Colors.dart' as Style;
+import 'package:mobile/utilities/StringConstants.dart';
 import 'package:mobile/utilities/constants.dart';
 import 'package:shared_preferences/shared_preferences.dart';
-
 import 'CatToChannels.dart';
 
 class CategoryScreen extends StatefulWidget {
@@ -26,12 +24,9 @@ class _CategoryScreenState extends State<CategoryScreen> {
   SearchBar searchBar;
   String token;
 
-  List<Lists> categories;
-
-  List<Lists> filters = new List<Lists>();
-
+  List<CategoryListModel> categories;
+  List<CategoryListModel> filters = [];
   bool isLoading = true;
-
   AppBar buildAppBar(BuildContext context) {
     return new AppBar(
         backgroundColor: Style.Colors.primaryColor,
@@ -57,7 +52,6 @@ class _CategoryScreenState extends State<CategoryScreen> {
     super.initState();
     prefs.then((value) {
       token = value.getString(Constants.USER_TOKEN);
-      // categoriesBloc..getCategories(token);
       repositories.getCategories(token).then((value) {
         setState(() {
           this.categories = value.categories.list;
@@ -82,7 +76,6 @@ class _CategoryScreenState extends State<CategoryScreen> {
   void dispose() {
     // TODO: implement dispose
     super.dispose();
-    // categoriesBloc.dispose();
   }
 
   void search(text) {
@@ -90,22 +83,27 @@ class _CategoryScreenState extends State<CategoryScreen> {
         text.toString().isNotEmpty &&
         text.toString().length > 0 &&
         filters != null) {
-      List<Lists> searchable = new List<Lists>();
+      List<CategoryListModel> searchable = [];
       for (var i = 0; i < filters.length; i++) {
-        if (filters[i].name.toLowerCase().contains(text) ||
-            filters[i].counter.toString().toLowerCase().contains(text)) {
+        if (filters[i]
+                .name
+                .toLowerCase()
+                .contains(text.toString().toLowerCase()) ||
+            filters[i]
+                .counter
+                .toString()
+                .toLowerCase()
+                .contains(text.toString().toLowerCase())) {
           searchable.add(filters[i]);
         }
       }
       setState(() {
         categories = searchable;
       });
-      print(text);
     } else {
       setState(() {
         categories = filters;
       });
-      print(text);
     }
   }
 
@@ -117,25 +115,6 @@ class _CategoryScreenState extends State<CategoryScreen> {
       body: isLoading ? _buildLoadingWidget() : _buildCategoriesWidget(),
     );
   }
-
-  // StreamBuilder<CategoryResponse>(
-  //       stream: categoriesBloc.subject.stream,
-  //       builder: (context, AsyncSnapshot<CategoryResponse> snapshot) {
-  //         if (snapshot.hasData) {
-  //           if (snapshot.data.error != null && snapshot.data.error.length > 0) {
-  //             return _buildErrorWidget(snapshot.data.error);
-  //           }
-  //           this.categories = snapshot.data.categories.list;
-  //           this.filters = snapshot.data.categories.list;
-  //           return _buildCategoriesWidget();
-  //         } else if (snapshot.hasError) {
-  //           return _buildErrorWidget(snapshot.error);
-  //         } else {
-  //           return _buildLoadingWidget();
-  //         }
-  //       },
-  //     )
-
   Widget _buildLoadingWidget() {
     return Center(
       child: Column(
@@ -184,10 +163,17 @@ class _CategoryScreenState extends State<CategoryScreen> {
               borderRadius: BorderRadius.circular(4),
             ),
             child: ListTile(
-              leading: CircleAvatar(
-                backgroundColor: Style.Colors.primaryColor,
-                backgroundImage: NetworkImage(cat.poster),
-              ),
+              leading: cat.poster != null
+                  ? CircleAvatar(
+                      backgroundColor: Style.Colors.primaryColor,
+                      backgroundImage: NetworkImage(cat.poster),
+                    )
+                  : Icon(
+                      cat.id != StringConstants.FAVOURITES
+                          ? Icons.ondemand_video_sharp
+                          : Icons.star,
+                      color: Colors.orange,
+                    ),
               title: Text(
                 cat.name + "(" + cat.counter.toString() + ")",
                 style: TextStyle(
@@ -209,6 +195,7 @@ class _CategoryScreenState extends State<CategoryScreen> {
                 );
               },
             ),
+
           );
         },
       );

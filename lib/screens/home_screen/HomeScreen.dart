@@ -1,10 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:mobile/api_bloc/get_categories_bloc.dart';
-import 'package:mobile/api_bloc/get_channels_bloc.dart';
 import 'package:mobile/models/categories/categories.dart';
 import 'package:mobile/models/categories/category_response.dart';
 import 'package:mobile/screens/home_screen/widgets/categories.dart';
-import 'package:mobile/theme/Colors.dart' as Style;
 import 'package:mobile/utilities/constants.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
@@ -14,23 +12,23 @@ class HomeScreen extends StatefulWidget {
 }
 
 class _HomeScreenState extends State<HomeScreen> {
-  final GlobalKey<ScaffoldState> _scaffoldKey = new GlobalKey<ScaffoldState>();
-
   Future<SharedPreferences> prefs = SharedPreferences.getInstance();
 
   String token;
 
   @override
   void initState() {
+    initData();
+    super.initState();
+  }
+
+  void initData() {
     prefs.then((value) {
       token = value.getString(Constants.USER_TOKEN);
-      print(token);
       categoriesBloc..getCategories(token);
     }).catchError((onError) {
       Constants.showToast(context, "You need to login to perform this action.");
     });
-    super.initState();
-
   }
 
   @override
@@ -88,7 +86,7 @@ class _HomeScreenState extends State<HomeScreen> {
   }
 
   Widget _buildCategoriesWidget(CategoryResponse data) {
-    List<Lists> categories = data.categories.list;
+    List<CategoryListModel> categories = data.categories.list;
     if (categories.length == 0) {
       return Container(
         child: Text("No Categories found!"),

@@ -1,13 +1,13 @@
 class Channels {
-  List<Items> items;
+  List<ChannelModel> items;
 
   Channels({this.items});
 
   Channels.fromJson(Map<String, dynamic> json) {
     if (json['items'] != null) {
-      items = <Items>[];
+      items = <ChannelModel>[];
       json['items'].forEach((v) {
-        items.add(new Items.fromJson(v));
+        items.add(new ChannelModel.fromJson(v));
       });
     }
   }
@@ -21,16 +21,16 @@ class Channels {
   }
 }
 
-class Items {
+class ChannelModel {
   String id;
   String title;
   String url;
   String logo;
   String tvgId;
 
-  Items({this.id, this.title, this.url, this.logo, this.tvgId});
+  ChannelModel({this.id, this.title, this.url, this.logo, this.tvgId});
 
-  Items.fromJson(Map<String, dynamic> json) {
+  ChannelModel.fromJson(Map<String, dynamic> json) {
     id = json['id'];
     title = json['title'];
     url = json['url'];

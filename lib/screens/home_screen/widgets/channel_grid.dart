@@ -2,10 +2,13 @@ import 'package:flutter/material.dart';
 import 'package:mobile/models/channels/channel_response.dart';
 import 'package:mobile/screens/playlist_screen/widgets/vlc_player_widget.dart';
 import 'package:mobile/theme/Colors.dart' as Style;
+import 'package:mobile/utilities/default_icon.dart';
 
 class ChannelGrid extends StatefulWidget {
   final ChannelResponse channels;
+
   ChannelGrid({Key key, this.channels}) : super(key: key);
+
   @override
   _ChannelGridState createState() => _ChannelGridState();
 }
@@ -18,8 +21,10 @@ class _ChannelGridState extends State<ChannelGrid> {
     return Scaffold(
       body: GridView.count(
         crossAxisCount: 2,
-        children: List.generate(widget.channels.channels.items != null ?
-        widget.channels.channels.items.length : 0, (index) {
+        children: List.generate(
+            widget.channels.channels.items != null
+                ? widget.channels.channels.items.length
+                : 0, (index) {
           var data = widget.channels.channels.items[index];
           return GestureDetector(
             onTap: () {
@@ -40,15 +45,27 @@ class _ChannelGridState extends State<ChannelGrid> {
                 elevation: 4,
                 child: Column(
                   children: [
-                    Container(
-                      height: 120,
-                      decoration: BoxDecoration(
-                        borderRadius: BorderRadius.all(Radius.circular(2.0)),
-                        shape: BoxShape.rectangle,
-                        image: DecorationImage(
-                            image: NetworkImage(data.logo), fit: BoxFit.cover),
-                      ),
-                    ),
+                    data.logo.isNotEmpty
+                        ? Container(
+                            height: 120,
+                            decoration: BoxDecoration(
+                              borderRadius:
+                                  BorderRadius.all(Radius.circular(2.0)),
+                              shape: BoxShape.rectangle,
+                              image: DecorationImage(
+                                  image: NetworkImage(data.logo),
+                                  fit: BoxFit.cover),
+                            ),
+                          )
+                        : Container(
+                            height: 120,
+                            decoration: BoxDecoration(
+                              borderRadius:
+                                  BorderRadius.all(Radius.circular(2.0)),
+                              shape: BoxShape.rectangle,
+                            ),
+                            child: DefaultIcon(),
+                          ),
                     SizedBox(
                       height: 10.0,
                     ),

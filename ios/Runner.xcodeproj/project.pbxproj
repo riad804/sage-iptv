@@ -9,29 +9,12 @@
 /* Begin PBXBuildFile section */
 		1498D2341E8E89220040F4C2 /* GeneratedPluginRegistrant.m in Sources */ = {isa = PBXBuildFile; fileRef = 1498D2331E8E89220040F4C2 /* GeneratedPluginRegistrant.m */; };
 		3B3967161E833CAA004F5970 /* AppFrameworkInfo.plist in Resources */ = {isa = PBXBuildFile; fileRef = 3B3967151E833CAA004F5970 /* AppFrameworkInfo.plist */; };
-		503E409A25FA82A900E9F4CA /* AudioToolbox.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 503E409925FA82A900E9F4CA /* AudioToolbox.framework */; };
-		503E409C25FA830F00E9F4CA /* AVFoundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 503E409B25FA830F00E9F4CA /* AVFoundation.framework */; };
-		503E409E25FA831A00E9F4CA /* CFNetwork.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 503E409D25FA831A00E9F4CA /* CFNetwork.framework */; };
-		503E40A025FA832A00E9F4CA /* CoreFoundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 503E409F25FA832A00E9F4CA /* CoreFoundation.framework */; };
-		503E40A225FA833600E9F4CA /* CoreGraphics.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 503E40A125FA833600E9F4CA /* CoreGraphics.framework */; };
-		503E40A425FA834100E9F4CA /* CoreMedia.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 503E40A325FA834100E9F4CA /* CoreMedia.framework */; };
-		503E40A625FA836700E9F4CA /* CoreText.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 503E40A525FA836600E9F4CA /* CoreText.framework */; };
-		503E40A825FA837100E9F4CA /* CoreVideo.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 503E40A725FA837100E9F4CA /* CoreVideo.framework */; };
-		503E40AA25FA837E00E9F4CA /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 503E40A925FA837E00E9F4CA /* Foundation.framework */; };
-		503E40AC25FA839000E9F4CA /* libbz2.tbd in Frameworks */ = {isa = PBXBuildFile; fileRef = 503E40AB25FA839000E9F4CA /* libbz2.tbd */; };
-		503E40AE25FA839F00E9F4CA /* libc++.tbd in Frameworks */ = {isa = PBXBuildFile; fileRef = 503E40AD25FA839F00E9F4CA /* libc++.tbd */; };
-		503E40B025FA83B400E9F4CA /* libiconv.tbd in Frameworks */ = {isa = PBXBuildFile; fileRef = 503E40AF25FA83B400E9F4CA /* libiconv.tbd */; };
-		503E40B225FA83C000E9F4CA /* libxml2.tbd in Frameworks */ = {isa = PBXBuildFile; fileRef = 503E40B125FA83C000E9F4CA /* libxml2.tbd */; };
-		503E40B425FA83CB00E9F4CA /* OpenGLES.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 503E40B325FA83CB00E9F4CA /* OpenGLES.framework */; };
-		503E40B625FA83D600E9F4CA /* QuartzCore.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 503E40B525FA83D600E9F4CA /* QuartzCore.framework */; };
-		503E40B825FA83E200E9F4CA /* Security.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 503E40B725FA83E200E9F4CA /* Security.framework */; };
-		503E40BA25FA83F100E9F4CA /* VideoToolbox.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 503E40B925FA83F100E9F4CA /* VideoToolbox.framework */; };
-		503E40BC25FA83FB00E9F4CA /* UIKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 503E40BB25FA83FB00E9F4CA /* UIKit.framework */; };
 		6C1DFE664C9A95EC673396D1 /* Pods_Runner.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 62F24C0AFC2F4C12BD8BD0F9 /* Pods_Runner.framework */; };
 		74858FAF1ED2DC5600515810 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74858FAE1ED2DC5600515810 /* AppDelegate.swift */; };
 		97C146FC1CF9000F007C117D /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 97C146FA1CF9000F007C117D /* Main.storyboard */; };
 		97C146FE1CF9000F007C117D /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 97C146FD1CF9000F007C117D /* Assets.xcassets */; };
 		97C147011CF9000F007C117D /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 97C146FF1CF9000F007C117D /* LaunchScreen.storyboard */; };
+		A62531C025EBE240002B597B /* StoreKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = A62531BF25EBE240002B597B /* StoreKit.framework */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXCopyFilesBuildPhase section */
@@ -53,24 +36,6 @@
 		32822192E26AC2BAB0DF466C /* Pods-Runner.profile.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Runner.profile.xcconfig"; path = "Target Support Files/Pods-Runner/Pods-Runner.profile.xcconfig"; sourceTree = "<group>"; };
 		3A01176181B8BC369B8A8D2E /* Pods-Runner.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Runner.release.xcconfig"; path = "Target Support Files/Pods-Runner/Pods-Runner.release.xcconfig"; sourceTree = "<group>"; };
 		3B3967151E833CAA004F5970 /* AppFrameworkInfo.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; name = AppFrameworkInfo.plist; path = Flutter/AppFrameworkInfo.plist; sourceTree = "<group>"; };
-		503E409925FA82A900E9F4CA /* AudioToolbox.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = AudioToolbox.framework; path = System/Library/Frameworks/AudioToolbox.framework; sourceTree = SDKROOT; };
-		503E409B25FA830F00E9F4CA /* AVFoundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = AVFoundation.framework; path = System/Library/Frameworks/AVFoundation.framework; sourceTree = SDKROOT; };
-		503E409D25FA831A00E9F4CA /* CFNetwork.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CFNetwork.framework; path = System/Library/Frameworks/CFNetwork.framework; sourceTree = SDKROOT; };
-		503E409F25FA832A00E9F4CA /* CoreFoundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreFoundation.framework; path = System/Library/Frameworks/CoreFoundation.framework; sourceTree = SDKROOT; };
-		503E40A125FA833600E9F4CA /* CoreGraphics.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreGraphics.framework; path = System/Library/Frameworks/CoreGraphics.framework; sourceTree = SDKROOT; };
-		503E40A325FA834100E9F4CA /* CoreMedia.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreMedia.framework; path = System/Library/Frameworks/CoreMedia.framework; sourceTree = SDKROOT; };
-		503E40A525FA836600E9F4CA /* CoreText.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreText.framework; path = System/Library/Frameworks/CoreText.framework; sourceTree = SDKROOT; };
-		503E40A725FA837100E9F4CA /* CoreVideo.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreVideo.framework; path = System/Library/Frameworks/CoreVideo.framework; sourceTree = SDKROOT; };
-		503E40A925FA837E00E9F4CA /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = System/Library/Frameworks/Foundation.framework; sourceTree = SDKROOT; };
-		503E40AB25FA839000E9F4CA /* libbz2.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libbz2.tbd; path = usr/lib/libbz2.tbd; sourceTree = SDKROOT; };
-		503E40AD25FA839F00E9F4CA /* libc++.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = "libc++.tbd"; path = "usr/lib/libc++.tbd"; sourceTree = SDKROOT; };
-		503E40AF25FA83B400E9F4CA /* libiconv.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libiconv.tbd; path = usr/lib/libiconv.tbd; sourceTree = SDKROOT; };
-		503E40B125FA83C000E9F4CA /* libxml2.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libxml2.tbd; path = usr/lib/libxml2.tbd; sourceTree = SDKROOT; };
-		503E40B325FA83CB00E9F4CA /* OpenGLES.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = OpenGLES.framework; path = System/Library/Frameworks/OpenGLES.framework; sourceTree = SDKROOT; };
-		503E40B525FA83D600E9F4CA /* QuartzCore.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = QuartzCore.framework; path = System/Library/Frameworks/QuartzCore.framework; sourceTree = SDKROOT; };
-		503E40B725FA83E200E9F4CA /* Security.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Security.framework; path = System/Library/Frameworks/Security.framework; sourceTree = SDKROOT; };
-		503E40B925FA83F100E9F4CA /* VideoToolbox.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = VideoToolbox.framework; path = System/Library/Frameworks/VideoToolbox.framework; sourceTree = SDKROOT; };
-		503E40BB25FA83FB00E9F4CA /* UIKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = UIKit.framework; path = System/Library/Frameworks/UIKit.framework; sourceTree = SDKROOT; };
 		62F24C0AFC2F4C12BD8BD0F9 /* Pods_Runner.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_Runner.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		74858FAD1ED2DC5600515810 /* Runner-Bridging-Header.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "Runner-Bridging-Header.h"; sourceTree = "<group>"; };
 		74858FAE1ED2DC5600515810 /* AppDelegate.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
@@ -83,6 +48,8 @@
 		97C147001CF9000F007C117D /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
 		97C147021CF9000F007C117D /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
 		9912354BBDEA2CEAC0DB9DA4 /* Pods-Runner.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Runner.debug.xcconfig"; path = "Target Support Files/Pods-Runner/Pods-Runner.debug.xcconfig"; sourceTree = "<group>"; };
+		A62531BF25EBE240002B597B /* StoreKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = StoreKit.framework; path = System/Library/Frameworks/StoreKit.framework; sourceTree = SDKROOT; };
+		A63FCD0226029B1D008C9E6B /* Runner.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = Runner.entitlements; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -90,25 +57,8 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				503E40BC25FA83FB00E9F4CA /* UIKit.framework in Frameworks */,
-				503E40BA25FA83F100E9F4CA /* VideoToolbox.framework in Frameworks */,
-				503E40B825FA83E200E9F4CA /* Security.framework in Frameworks */,
-				503E40B625FA83D600E9F4CA /* QuartzCore.framework in Frameworks */,
-				503E40B425FA83CB00E9F4CA /* OpenGLES.framework in Frameworks */,
-				503E40B225FA83C000E9F4CA /* libxml2.tbd in Frameworks */,
-				503E40B025FA83B400E9F4CA /* libiconv.tbd in Frameworks */,
-				503E40AE25FA839F00E9F4CA /* libc++.tbd in Frameworks */,
-				503E40AC25FA839000E9F4CA /* libbz2.tbd in Frameworks */,
-				503E40AA25FA837E00E9F4CA /* Foundation.framework in Frameworks */,
-				503E40A825FA837100E9F4CA /* CoreVideo.framework in Frameworks */,
-				503E40A625FA836700E9F4CA /* CoreText.framework in Frameworks */,
-				503E40A425FA834100E9F4CA /* CoreMedia.framework in Frameworks */,
-				503E40A225FA833600E9F4CA /* CoreGraphics.framework in Frameworks */,
-				503E40A025FA832A00E9F4CA /* CoreFoundation.framework in Frameworks */,
-				503E409E25FA831A00E9F4CA /* CFNetwork.framework in Frameworks */,
-				503E409C25FA830F00E9F4CA /* AVFoundation.framework in Frameworks */,
-				503E409A25FA82A900E9F4CA /* AudioToolbox.framework in Frameworks */,
 				6C1DFE664C9A95EC673396D1 /* Pods_Runner.framework in Frameworks */,
+				A62531C025EBE240002B597B /* StoreKit.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -158,6 +108,7 @@
 		97C146F01CF9000F007C117D /* Runner */ = {
 			isa = PBXGroup;
 			children = (
+				A63FCD0226029B1D008C9E6B /* Runner.entitlements */,
 				97C146FA1CF9000F007C117D /* Main.storyboard */,
 				97C146FD1CF9000F007C117D /* Assets.xcassets */,
 				97C146FF1CF9000F007C117D /* LaunchScreen.storyboard */,
@@ -173,24 +124,7 @@
 		D92B0B8BC68EBF6410E2AEE1 /* Frameworks */ = {
 			isa = PBXGroup;
 			children = (
-				503E40BB25FA83FB00E9F4CA /* UIKit.framework */,
-				503E40B925FA83F100E9F4CA /* VideoToolbox.framework */,
-				503E40B725FA83E200E9F4CA /* Security.framework */,
-				503E40B525FA83D600E9F4CA /* QuartzCore.framework */,
-				503E40B325FA83CB00E9F4CA /* OpenGLES.framework */,
-				503E40B125FA83C000E9F4CA /* libxml2.tbd */,
-				503E40AF25FA83B400E9F4CA /* libiconv.tbd */,
-				503E40AD25FA839F00E9F4CA /* libc++.tbd */,
-				503E40AB25FA839000E9F4CA /* libbz2.tbd */,
-				503E40A925FA837E00E9F4CA /* Foundation.framework */,
-				503E40A725FA837100E9F4CA /* CoreVideo.framework */,
-				503E40A525FA836600E9F4CA /* CoreText.framework */,
-				503E40A325FA834100E9F4CA /* CoreMedia.framework */,
-				503E40A125FA833600E9F4CA /* CoreGraphics.framework */,
-				503E409F25FA832A00E9F4CA /* CoreFoundation.framework */,
-				503E409D25FA831A00E9F4CA /* CFNetwork.framework */,
-				503E409B25FA830F00E9F4CA /* AVFoundation.framework */,
-				503E409925FA82A900E9F4CA /* AudioToolbox.framework */,
+				A62531BF25EBE240002B597B /* StoreKit.framework */,
 				62F24C0AFC2F4C12BD8BD0F9 /* Pods_Runner.framework */,
 			);
 			name = Frameworks;
@@ -401,6 +335,7 @@
 				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer";
 				COPY_PHASE_STRIP = NO;
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_BITCODE = NO;
 				ENABLE_NS_ASSERTIONS = NO;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
 				GCC_C_LANGUAGE_STANDARD = gnu99;
@@ -424,9 +359,13 @@
 			isa = XCBuildConfiguration;
 			baseConfigurationReference = 7AFA3C8E1D35360C0083082E /* Release.xcconfig */;
 			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = "$(inherited)";
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CLANG_ENABLE_MODULES = YES;
-				CURRENT_PROJECT_VERSION = "$(FLUTTER_BUILD_NUMBER)";
+				CODE_SIGN_ENTITLEMENTS = Runner/Runner.entitlements;
+				CURRENT_PROJECT_VERSION = 6;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = 89W8E8TT74;
 				ENABLE_BITCODE = NO;
 				FRAMEWORK_SEARCH_PATHS = (
 					"$(inherited)",
@@ -441,6 +380,9 @@
 					"$(inherited)",
 					"$(PROJECT_DIR)/Flutter",
 				);
+				MARKETING_VERSION = 1.2.0;
+				ONLY_ACTIVE_ARCH = YES;
+				OTHER_SWIFT_FLAGS = "$(inherited)";
 				PRODUCT_BUNDLE_IDENTIFIER = co.sageiptv.mobile;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_OBJC_BRIDGING_HEADER = "Runner/Runner-Bridging-Header.h";
@@ -480,6 +422,7 @@
 				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer";
 				COPY_PHASE_STRIP = NO;
 				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_BITCODE = NO;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
 				ENABLE_TESTABILITY = YES;
 				GCC_C_LANGUAGE_STANDARD = gnu99;
@@ -535,6 +478,7 @@
 				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer";
 				COPY_PHASE_STRIP = NO;
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_BITCODE = NO;
 				ENABLE_NS_ASSERTIONS = NO;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
 				GCC_C_LANGUAGE_STANDARD = gnu99;
@@ -560,9 +504,12 @@
 			isa = XCBuildConfiguration;
 			baseConfigurationReference = 9740EEB21CF90195004384FC /* Debug.xcconfig */;
 			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = "$(inherited)";
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CLANG_ENABLE_MODULES = YES;
-				CURRENT_PROJECT_VERSION = "$(FLUTTER_BUILD_NUMBER)";
+				CODE_SIGN_ENTITLEMENTS = Runner/Runner.entitlements;
+				CURRENT_PROJECT_VERSION = 6;
+				DEVELOPMENT_TEAM = 89W8E8TT74;
 				ENABLE_BITCODE = NO;
 				FRAMEWORK_SEARCH_PATHS = (
 					"$(inherited)",
@@ -577,6 +524,9 @@
 					"$(inherited)",
 					"$(PROJECT_DIR)/Flutter",
 				);
+				MARKETING_VERSION = 1.2.0;
+				ONLY_ACTIVE_ARCH = YES;
+				OTHER_SWIFT_FLAGS = "$(inherited)";
 				PRODUCT_BUNDLE_IDENTIFIER = co.sageiptv.mobile;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_OBJC_BRIDGING_HEADER = "Runner/Runner-Bridging-Header.h";
@@ -590,9 +540,13 @@
 			isa = XCBuildConfiguration;
 			baseConfigurationReference = 7AFA3C8E1D35360C0083082E /* Release.xcconfig */;
 			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = "$(inherited)";
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CLANG_ENABLE_MODULES = YES;
-				CURRENT_PROJECT_VERSION = "$(FLUTTER_BUILD_NUMBER)";
+				CODE_SIGN_ENTITLEMENTS = Runner/Runner.entitlements;
+				CURRENT_PROJECT_VERSION = 6;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = 89W8E8TT74;
 				ENABLE_BITCODE = NO;
 				FRAMEWORK_SEARCH_PATHS = (
 					"$(inherited)",
@@ -607,6 +561,9 @@
 					"$(inherited)",
 					"$(PROJECT_DIR)/Flutter",
 				);
+				MARKETING_VERSION = 1.2.0;
+				ONLY_ACTIVE_ARCH = YES;
+				OTHER_SWIFT_FLAGS = "$(inherited)";
 				PRODUCT_BUNDLE_IDENTIFIER = co.sageiptv.mobile;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_OBJC_BRIDGING_HEADER = "Runner/Runner-Bridging-Header.h";

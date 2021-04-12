@@ -1,5 +1,4 @@
 import 'package:flutter/material.dart';
-import 'package:mobile/theme/Colors.dart' as Style;
 
 class SubmitButton extends StatelessWidget {
   final String text;
@@ -19,9 +18,13 @@ class SubmitButton extends StatelessWidget {
     return Container(
       margin: EdgeInsets.symmetric(vertical: 10),
       width: size.width * 0.8,
-      child: FlatButton(
-        padding: EdgeInsets.symmetric(vertical: 20, horizontal: 40),
-        color: color,
+      child: TextButton(
+        style: TextButton.styleFrom(
+          primary: Colors.white,
+          backgroundColor: Colors.orange,
+          onSurface: Colors.grey,
+          padding: EdgeInsets.symmetric(vertical: 20, horizontal: 40)
+        ),
         onPressed: press,
         child: Text(
           text,

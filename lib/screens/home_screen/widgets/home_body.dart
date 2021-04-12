@@ -1,10 +1,9 @@
 import 'package:flutter/material.dart';
-import 'package:mobile/api_bloc/get_channels_bloc.dart';
 import 'package:mobile/models/channels/channel_response.dart';
 import 'package:mobile/repositories/Repositories.dart';
+import 'package:mobile/theme/Colors.dart' as Style;
 import 'package:mobile/utilities/constants.dart';
 import 'package:shared_preferences/shared_preferences.dart';
-import 'package:mobile/theme/Colors.dart' as Style;
 
 import 'channel_grid.dart';
 import 'channel_list.dart';
@@ -12,7 +11,9 @@ import 'channel_list.dart';
 class HomeBody extends StatefulWidget {
   final String catId;
   final String token;
-  HomeBody({Key key, @required this.catId, @required this.token}) : super(key: key);
+
+  HomeBody({Key key, @required this.catId, @required this.token})
+      : super(key: key);
 
   @override
   _HomeBodyState createState() => _HomeBodyState();
@@ -25,10 +26,20 @@ class _HomeBodyState extends State<HomeBody> {
 
   @override
   void initState() {
-    print(widget.catId);
     // channelsBloc..drainStream();
     // channelsBloc..getChannels(widget.token, widget.catId);
 
+    initData();
+    super.initState();
+  }
+
+  @override
+  void didUpdateWidget(covariant HomeBody oldWidget) {
+    super.didUpdateWidget(oldWidget);
+    initData();
+  }
+
+  void initData() {
     repositories.getChannels(widget.token, widget.catId).then((value) {
       setState(() {
         this.channels = value;
@@ -40,14 +51,11 @@ class _HomeBodyState extends State<HomeBody> {
         isLoading = false;
       });
     });
-    super.initState();
   }
 
   @override
   void dispose() {
     super.dispose();
-    // channelsBloc.drainStream();
-    // channelsBloc.dispose();
   }
 
   @override
@@ -56,35 +64,7 @@ class _HomeBodyState extends State<HomeBody> {
       body: FutureBuilder<bool>(
         future: _getIsList(),
         builder: (BuildContext context, AsyncSnapshot<bool> snap) {
-          return isLoading ? _buildLoadingWidget()
-              : _buildChannelsWidget(snap);
-          // return StreamBuilder<ChannelResponse>(
-          //   stream: channelsBloc.subject.stream,
-          //   builder: (context, AsyncSnapshot<ChannelResponse> snapshot) {
-          //     if (snapshot.hasData) {
-          //       if (snapshot.data.error != null &&
-          //           snapshot.data.error.length > 0) {
-          //         print(snapshot.data.error);
-          //         return Container();
-          //       }
-          //       // when result success
-          //       if (snap.hasData && snap.data) {
-          //         return ChannelList(
-          //           channels: snapshot.data,
-          //         );
-          //       } else {
-          //         return ChannelGrid(
-          //           channels: snapshot.data,
-          //         );
-          //       }
-          //     } else if (snapshot.hasError) {
-          //       print(snapshot.hasError);
-          //       return Container();
-          //     } else {
-          //       return _buildLoadingWidget();
-          //     }
-          //   },
-          // );
+          return isLoading ? _buildLoadingWidget() : _buildChannelsWidget(snap);
         },
       ),
     );

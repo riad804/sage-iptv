@@ -1,14 +1,13 @@
 import 'dart:async';
 import 'dart:io';
-
 import 'package:flutter/material.dart';
 import 'package:in_app_purchase/in_app_purchase.dart';
 import 'package:mobile/repositories/Repositories.dart';
 import 'package:mobile/theme/Colors.dart' as Style;
 import 'package:mobile/utilities/constants.dart';
 import 'package:shared_preferences/shared_preferences.dart';
-
 import 'consumable_store.dart';
+import 'package:flutter_html/flutter_html.dart';
 
 const bool _kAutoConsume = true;
 
@@ -50,11 +49,13 @@ class _InAppPurchageState extends State<InAppPurchage> {
 
     if (Platform.isAndroid) {
       _kProductIds = <String>[
-        Constants.ANDROID_PRODUCT_ID
+        Constants.ANDROID_PRODUCT_ID,
+        Constants.ANDROID_REMOVE_ADS
       ];
     } else if (Platform.isIOS) {
       _kProductIds = <String>[
-        Constants.IOS_PRODUCT_ID
+        Constants.IOS_PRODUCT_ID,
+        Constants.IOS_REMOVE_ADS
       ];
     }
 
@@ -174,7 +175,7 @@ class _InAppPurchageState extends State<InAppPurchage> {
       key: _scaffoldKey,
       appBar: AppBar(
         backgroundColor: Style.Colors.primaryColor,
-        title: const Text('Purchasing'),
+        title: const Text('Premium'),
       ),
       body: Stack(
         children: stack,
@@ -237,7 +238,6 @@ class _InAppPurchageState extends State<InAppPurchage> {
         var result = InAppPurchaseConnection.instance.completePurchase(purchase);
         result.then((value) {
           if (value.responseCode != BillingResponse.ok) {
-            _onPurchaseComplete();
             print("result: ${value.responseCode} (${value.debugMessage})");
           }
         }).catchError((onError) {
@@ -246,16 +246,34 @@ class _InAppPurchageState extends State<InAppPurchage> {
       }
       return MapEntry<String, PurchaseDetails>(purchase.productID, purchase);
     }));
+
     productList.addAll(_products.map(
           (ProductDetails productDetails) {
         PurchaseDetails previousPurchase = purchases[productDetails.id];
+
+        String description;
+        if(productDetails.id == Constants.ANDROID_PRODUCT_ID || productDetails.id == Constants.IOS_PRODUCT_ID) {
+          description = Constants.GO_PREMIUM_DESC;
+        } else if (productDetails.id == Constants.ANDROID_REMOVE_ADS || productDetails.id == Constants.IOS_REMOVE_ADS) {
+          description = Constants.REMOVE_ADS_DESC;
+        } else {
+          description = null;
+        }
+
         return ListTile(
-            title: Text(
-              productDetails.title,
-            ),
-            subtitle: Text(
-              productDetails.description,
-            ),
+            title: Text(productDetails.title,),
+            subtitle: description != null ? Container(
+              padding: EdgeInsets.all(25),
+              decoration: BoxDecoration(
+                color: Colors.white,
+                border: Border.all(
+                  color: Colors.white, //Style.Colors.primaryColor,
+                  width: 2,
+                ),
+                borderRadius: BorderRadius.circular(16),
+              ),
+              child: Html(data:description),
+            ) : Text(''),
             trailing: previousPurchase != null
                 ? Icon(Icons.check)
                 : TextButton(
@@ -268,7 +286,7 @@ class _InAppPurchageState extends State<InAppPurchage> {
                 PurchaseParam purchaseParam = PurchaseParam(
                     productDetails: productDetails,
                     applicationUserName: null,
-                    sandboxTesting: true);
+                    sandboxTesting: false);
                 if (productDetails.id == _kConsumableId) {
                   _connection.buyConsumable(
                       purchaseParam: purchaseParam,
@@ -278,7 +296,8 @@ class _InAppPurchageState extends State<InAppPurchage> {
                       purchaseParam: purchaseParam);
                 }
               },
-            ));
+            ),
+        );
       },
     ));
 
@@ -366,6 +385,10 @@ class _InAppPurchageState extends State<InAppPurchage> {
     });
   }
 
+  Future<bool> _isPremium() {
+    return Future<bool>.value(true);
+  }
+
   Future<bool> _verifyPurchase(PurchaseDetails purchaseDetails) {
     // IMPORTANT!! Always verify a purchase before delivering the product.
     // For the purpose of an example, we directly return true.
@@ -394,38 +417,45 @@ class _InAppPurchageState extends State<InAppPurchage> {
         }
         if (Platform.isAndroid) {
           if (!_kAutoConsume && purchaseDetails.productID == _kConsumableId) {
-            await InAppPurchaseConnection.instance
-                .consumePurchase(purchaseDetails);
+            await InAppPurchaseConnection.instance.consumePurchase(purchaseDetails);
           }
         }
         if (purchaseDetails.pendingCompletePurchase) {
           var result = await InAppPurchaseConnection.instance.completePurchase(purchaseDetails);
-          if (result.responseCode != BillingResponse.ok) {
-            _onPurchaseComplete();
-            print("result: ${result.responseCode} (${result.debugMessage})");
-          }
+          Future<SharedPreferences> prefs = SharedPreferences.getInstance();
+          prefs.then((value) {
+            if ( value.getString(Constants.USER_TOKEN) == null) {
+              _saveShowAdsOff();
+            } else {
+              var iapNotification = Map();
+              iapNotification["active"]= true;
+              iapNotification["purchaseid"]=  purchaseDetails.purchaseID;
+              iapNotification["productid"] =  purchaseDetails.productID;
+              _iapNotification(iapNotification);
+            }
+          });
         }
       }
     });
   }
 
-  void _onPurchaseComplete() async {
-    _onLoading();
-    Repositories repositories = new Repositories();
+  _getUserToken() async {
     SharedPreferences prefs = await SharedPreferences.getInstance();
-    repositories.appPurchaseStatus(prefs.getString(Constants.USER_TOKEN))
-    .then((value) {
-      if (value.data.status != null && value.data.status == "success") {
-        _onHideLoading();
-        Constants.showToast(context, "Purchased Successfully!");
-      } else {
-        _onHideLoading();
-        Constants.showToast(context, "Please contact support!");
+    return await prefs.getString(Constants.USER_TOKEN);
+  }
+
+  _saveShowAdsOff() async {
+    SharedPreferences prefs = await SharedPreferences.getInstance();
+    await prefs.setBool('showAds', false);
+  }
+
+  void _iapNotification(response) async {
+    Repositories repositories = new Repositories();
+      if(_getUserToken() != null) {
+        _onLoading();
+         repositories.iapNotification(_getUserToken(), response);
+         _onHideLoading();
       }
-    }).catchError((onError) {
-      _onHideLoading();
-      Constants.showToast(context, onError.toString());
-    });
   }
 
   void _onLoading() {

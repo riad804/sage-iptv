@@ -2,9 +2,7 @@ import 'dart:io';
 
 import 'package:admob_flutter/admob_flutter.dart';
 import 'package:flutter/material.dart';
-import 'package:flutter/services.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
-import 'package:flutter_svg/flutter_svg.dart';
 import 'package:font_awesome_flutter/font_awesome_flutter.dart';
 import 'package:mobile/api_bloc/get_activity_bloc.dart';
 import 'package:mobile/api_bloc/get_categories_bloc.dart';
@@ -18,10 +16,12 @@ import 'package:mobile/screens/home_screen/HomeScreen.dart';
 import 'package:mobile/screens/main_screen/bloc/main_bloc.dart';
 import 'package:mobile/screens/playlist_screen/PlaylistScreen.dart';
 import 'package:mobile/screens/search_screen/SearchScreen.dart';
-import 'package:mobile/screens/subscribe_screen/SubscribeScreen.dart';
+import 'package:mobile/screens/subscribe_screen/InAppPurchage.dart';
 import 'package:mobile/theme/Colors.dart' as Style;
+import 'package:mobile/utilities/StringConstants.dart';
 import 'package:mobile/utilities/constants.dart';
 import 'package:shared_preferences/shared_preferences.dart';
+import 'package:in_app_purchase/in_app_purchase.dart';
 
 class MainScreen extends StatefulWidget {
   @override
@@ -39,17 +39,22 @@ class _MainScreenState extends State<MainScreen> {
 
   String token;
   CategoryResponse _categoryResponse;
-
+  bool showAds = true;
   bool isProduction = false; //development or production environment
 
   @override
   void initState() {
     // TODO: implement initState
     super.initState();
-
     prefs.then((value) {
       token = value.getString(Constants.USER_TOKEN);
-      // print(token);
+      if(token == null){
+        prefs.then((ads) {
+          if(ads != null && ads.getBool('showAds') == false){
+            showAds = false;
+          }
+        });
+      }
       activityBloc..getActivity(token);
     }).catchError((onError) {
       Constants.showToast(context, "You need to login to perform this action.");
@@ -76,24 +81,12 @@ class _MainScreenState extends State<MainScreen> {
 
     interstitialAd.load();
     rewardAd.load();
-
-    // if (await interstitialAd.isLoaded) {
-    //   interstitialAd.show();
-    // } else if (await rewardAd.isLoaded) {
-    //   rewardAd.show();
-    // }
-
     categoriesBloc.drainStream();
     categoriesBloc.dispose();
   }
 
   @override
   Widget build(BuildContext context) {
-    final String assetName = 'assets/images/sageiptv-logo.svg';
-    var logo = SvgPicture.asset(
-      assetName,
-      semanticsLabel: 'Sage iptv Logo',
-    );
     return BlocProvider(
       create: (context) => MainBloc(),
       child:
@@ -115,7 +108,7 @@ class _MainScreenState extends State<MainScreen> {
                   children: [
                     Container(
                       height: 55,
-                      child: logo,
+                      child: Image.asset(Constants.LOGO_NAME),
                     ),
                   ],
                 ),
@@ -169,7 +162,7 @@ class _MainScreenState extends State<MainScreen> {
                     ),
                     accountName: Center(
                       child: Container(
-                        child: logo,
+                        child: Image.asset(Constants.LOGO_NAME),
                       ),
                     ),
                     accountEmail: Text(""),
@@ -224,13 +217,13 @@ class _MainScreenState extends State<MainScreen> {
                       color: Colors.orange,
                       size: 18,
                     ),
-                    title: Text("Subscribe"),
+                    title: Text("Premium"),
                     onTap: () {
                       _scaffoldKey.currentState.openEndDrawer();
                       Navigator.of(context).push(
                         MaterialPageRoute(
                           builder: (BuildContext context) {
-                            return SubscribeScreen();
+                            return InAppPurchage();
                           },
                         ),
                       );
@@ -251,8 +244,11 @@ class _MainScreenState extends State<MainScreen> {
                     },
                   ),
                   ListTile(
-                    leading: Icon(Icons.logout),
-                    title: Text("Log out"),
+                    leading:
+                        token == null ? Icon(Icons.login) : Icon(Icons.logout),
+                    title: Text(token == null
+                        ? StringConstants.LABEL_LOGIN
+                        : StringConstants.LABEL_LOGOUT),
                     onTap: () {
                       categoriesBloc.drainStream();
                       categoriesBloc.dispose();
@@ -281,11 +277,14 @@ class _MainScreenState extends State<MainScreen> {
                   stream: activityBloc.subject.stream,
                   builder: (context, AsyncSnapshot<ActivityResponse> snapshot) {
                     if (snapshot.hasData) {
+                      if(!snapshot.data.activity.showAds){
+                        showAds = false;
+                      }
                       if (snapshot.data.error != null &&
                           snapshot.data.error.length > 0) {
                         return _buildBottomSheet();
                       }
-                      if (snapshot.data.activity.showAds) {
+                      if (showAds) {
                         return Container(
                           child: AdmobBanner(
                             adUnitId: getBannerAdUnitId(),
@@ -330,13 +329,13 @@ class _MainScreenState extends State<MainScreen> {
               title: Text('Are you sure?'),
               content: Text('Do you want to exit App?'),
               actions: <Widget>[
-                FlatButton(
+                TextButton(
                   child: Text('No'),
                   onPressed: () {
                     Navigator.of(context).pop(false);
                   },
                 ),
-                FlatButton(
+                TextButton(
                   child: Text('Yes'),
                   onPressed: () {
                     Navigator.of(context).pop(true);
@@ -459,7 +458,7 @@ class _MainScreenState extends State<MainScreen> {
   }
 
   String getInterstitialAdUnitId() {
-    if  (isProduction) {
+    if (isProduction) {
       if (Platform.isIOS) {
         return 'ca-app-pub-6434673162453817/7982584533';
       } else if (Platform.isAndroid) {

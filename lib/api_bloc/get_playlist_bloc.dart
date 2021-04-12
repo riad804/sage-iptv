@@ -8,9 +8,10 @@ class PlayListBloc {
   final BehaviorSubject<PlayListResponse> _subject =
       BehaviorSubject<PlayListResponse>();
 
-  getPlayList(String token) async {
+  Future<bool> getPlayList(String token) async {
     PlayListResponse response = await _repositories.getPlaylist(token);
     _subject.sink.add(response);
+    return response.playList.lists.isEmpty;
   }
 
   void drainStream() {

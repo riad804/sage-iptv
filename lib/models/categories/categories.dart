@@ -1,7 +1,7 @@
 class Categories {
   String displayMode;
   String poster;
-  List<Lists> list;
+  List<CategoryListModel> list;
 
   Categories({this.displayMode, this.poster, this.list});
 
@@ -9,9 +9,9 @@ class Categories {
     displayMode = json['display_mode'];
     poster = json['poster'];
     if (json['list'] != null) {
-      list = <Lists>[];
+      list = <CategoryListModel>[];
       json['list'].forEach((v) {
-        list.add(new Lists.fromJson(v));
+        list.add(new CategoryListModel.fromJson(v));
       });
     }
   }
@@ -27,15 +27,15 @@ class Categories {
   }
 }
 
-class Lists {
+class CategoryListModel {
   String id;
   String poster;
   String name;
   int counter;
 
-  Lists({this.id, this.poster, this.name, this.counter});
+  CategoryListModel({this.id, this.poster, this.name, this.counter});
 
-  Lists.fromJson(Map<String, dynamic> json) {
+  CategoryListModel.fromJson(Map<String, dynamic> json) {
     id = json['id'];
     poster = json['poster'];
     name = json['name'];

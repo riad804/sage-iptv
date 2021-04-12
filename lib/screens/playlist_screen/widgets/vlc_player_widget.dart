@@ -1,9 +1,11 @@
 import 'dart:async';
 import 'dart:typed_data';
+
 import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_vlc_player/flutter_vlc_player.dart';
+import 'package:mobile/api_bloc/get_categories_bloc.dart';
 import 'package:mobile/api_bloc/get_channels_bloc.dart';
 import 'package:mobile/api_bloc/get_check_favourite_bloc.dart';
 import 'package:mobile/models/favourites/check_favourite_response.dart';
@@ -11,7 +13,6 @@ import 'package:mobile/repositories/Repositories.dart';
 import 'package:mobile/theme/Colors.dart' as Style;
 import 'package:mobile/utilities/constants.dart';
 import 'package:shared_preferences/shared_preferences.dart';
-import 'package:video_player_controls/video_player_controls.dart';
 import 'package:wakelock/wakelock.dart';
 
 class VlcPlayerWidget extends StatefulWidget {
@@ -50,6 +51,8 @@ class _VlcPlayerState extends State<VlcPlayerWidget> {
   String token;
   bool getCastDeviceBtnEnabled = false;
 
+  Future<void> initializePlayer() async {}
+
   @override
   void initState() {
     SystemChrome.setEnabledSystemUIOverlays([]);
@@ -59,16 +62,19 @@ class _VlcPlayerState extends State<VlcPlayerWidget> {
     ]);
     super.initState();
     Wakelock.toggle(enable: enable);
-    _videoViewController = new VlcPlayerController(onInit: () {
-      _videoViewController.play();
-      _startPLayerTimer();
-      _startCastDiscover();
-    });
-    _videoViewController.addListener(() {});
 
+    _videoViewController = VlcPlayerController.network(
+      widget.url,
+      hwAcc: HwAcc.FULL,
+      onInit: () {
+        _startPLayerTimer();
+        _startCastDiscover();
+      },
+      autoPlay: true,
+      options: VlcPlayerOptions(),
+    );
     prefs.then((value) {
       token = value.getString(Constants.USER_TOKEN);
-      print(token);
       checkFavouriteBloc..getCheckFavourite(token, widget.title);
     }).catchError((onError) {
       Constants.showToast(context, "You need to login to perform this action.");
@@ -85,12 +91,10 @@ class _VlcPlayerState extends State<VlcPlayerWidget> {
     ]);
     await Wakelock.toggle(enable: true);
     pTimer.cancel();
-    _videoViewController.removeListener(() {});
     await _videoViewController.stop();
     await _videoViewController.dispose();
-    // await _videoViewController.stopCastDiscovery();
+    await _videoViewController.stopRendererScanning();
     _updateSliderVisibility();
-
     checkFavouriteBloc..dispose();
   }
 
@@ -104,21 +108,20 @@ class _VlcPlayerState extends State<VlcPlayerWidget> {
   void _updateSliderVisibility() {
     _timer?.cancel();
     _timer = null;
-    setState(() {
-      _isVisible = false;
-      show = false;
-    });
+    if (this.mounted) {
+      setState(() {
+        _isVisible = false;
+        show = false;
+      });
+    }
   }
 
   void onEventKey(RawKeyEvent event) async {
-    print("RawKeyEvent =============> " + event.runtimeType.toString());
-    if (event.logicalKey.debugName.toString() == 'Media Play Pause') {}
     if ((event.logicalKey.debugName.toString() == 'Enter' ||
             event.logicalKey.debugName.toString() == 'Select') &&
-        _videoViewController.duration.inSeconds > 0) {
+        _videoViewController.value.duration.inSeconds > 0) {
       _initializeTimer();
       setState(() {
-        _focusNode.requestFocus();
         _isVisible = true;
       });
     }
@@ -129,7 +132,6 @@ class _VlcPlayerState extends State<VlcPlayerWidget> {
     String twoDigitMinutes = twoDigits(duration.inMinutes.remainder(60));
     String twoDigitSeconds = twoDigits(duration.inSeconds.remainder(60));
     return "${twoDigits(duration.inHours)}:$twoDigitMinutes:$twoDigitSeconds";
-    //return "${twoDigits(duration.inHours)}:$twoDigitMinutes";
   }
 
   String seconds2Minutes(seconds) {
@@ -147,7 +149,7 @@ class _VlcPlayerState extends State<VlcPlayerWidget> {
       child: GestureDetector(
         onTap: () {
           _initializeTimer();
-          if (_videoViewController.duration.inSeconds > 0) {
+          if (_videoViewController.value.duration.inSeconds > 0) {
             setState(() {
               _focusNode.requestFocus();
               _isVisible = true;
@@ -174,15 +176,7 @@ class _VlcPlayerState extends State<VlcPlayerWidget> {
                       width: MediaQuery.of(context).size.width,
                       child: new VlcPlayer(
                         aspectRatio: 16 / 9,
-                        url: widget.url,
                         controller: _videoViewController,
-                        placeholder: Container(
-                          height: 250.0,
-                          child: Row(
-                            mainAxisAlignment: MainAxisAlignment.center,
-                            children: <Widget>[CircularProgressIndicator()],
-                          ),
-                        ),
                       ),
                     ),
                     //Container
@@ -214,10 +208,9 @@ class _VlcPlayerState extends State<VlcPlayerWidget> {
                                 Text(
                                     _printDuration(Duration(
                                         seconds: _videoViewController
-                                            .duration.inSeconds)),
+                                            .value.duration.inSeconds)),
                                     style: TextStyle(
                                       color: Style.Colors.primaryColor,
-                                      // color: Color.fromRGBO(102, 45, 152, 1),
                                     )),
                               ],
                             ),
@@ -240,9 +233,9 @@ class _VlcPlayerState extends State<VlcPlayerWidget> {
                             // activeColor: Color.fromRGBO(102, 45, 152, 1),
                             value: sliderValue,
                             min: 0.0,
-                            max: _videoViewController.duration == null
+                            max: _videoViewController.value.duration == null
                                 ? 1.0
-                                : _videoViewController.duration.inSeconds
+                                : _videoViewController.value.duration.inSeconds
                                     .toDouble(),
                             onChanged: (progress) {
                               setState(() {
@@ -288,8 +281,11 @@ class _VlcPlayerState extends State<VlcPlayerWidget> {
                                   ],
                                 ),
                               ),
-                              RaisedButton(
-                                color: Colors.orange,
+                              ElevatedButton(
+                                style: ElevatedButton.styleFrom(
+                                  primary: Colors.orange, // background
+                                  onPrimary: Colors.white, // foreground
+                                ),
                                 child: Row(
                                   children: [
                                     Icon(
@@ -310,39 +306,9 @@ class _VlcPlayerState extends State<VlcPlayerWidget> {
                                 onPressed: !getCastDeviceBtnEnabled
                                     ? null
                                     : () {
-                                        _getCastDevices();
+                                        _getRendererDevices();
                                       },
                               ),
-                              // getCastDeviceBtnEnabled ?
-                              // RaisedButton(
-                              //   color: Colors.orange,
-                              //   child: Row(
-                              //     children: [
-                              //       Icon(
-                              //         Icons.cast,
-                              //         color: Colors.white,
-                              //       ),
-                              //       SizedBox(
-                              //         width: 10,
-                              //       ),
-                              //       Text(
-                              //         "Cast Stop",
-                              //         style: TextStyle(
-                              //           color: Colors.white,
-                              //         ),
-                              //       ),
-                              //     ],
-                              //   ),
-                              //   onPressed: () async {
-                              //     await _videoViewController.stopCastDiscovery();
-                              //     setState(() {
-                              //       getCastDeviceBtnEnabled = false;
-                              //     });
-                              //   },
-                              // ) : Container(
-                              //   width: 0,
-                              //   height: 0,
-                              // ),
                               SizedBox(
                                 width: 20,
                               ),
@@ -451,6 +417,7 @@ class _VlcPlayerState extends State<VlcPlayerWidget> {
     _repositories.addFavourite(token, widget.title).then((data) {
       if (data.data.status == "success") {
         checkFavouriteBloc..getCheckFavourite(token, widget.title);
+        refreshHomeList();
         Constants.showToast(context, "Added to Favourite Successfully!");
       } else {
         Constants.showToast(context, "Adding to Favourite Failed!");
@@ -466,6 +433,7 @@ class _VlcPlayerState extends State<VlcPlayerWidget> {
       if (data.data.status == "success") {
         checkFavouriteBloc..drainStream();
         checkFavouriteBloc..getCheckFavourite(token, widget.title);
+        refreshHomeList();
         Constants.showToast(context, "Removed from Favourite Successfully!");
       } else {
         Constants.showToast(context, "Removed from Favourite Failed!");
@@ -475,22 +443,28 @@ class _VlcPlayerState extends State<VlcPlayerWidget> {
     });
   }
 
+  void refreshHomeList() {
+    if (token == null) {
+      categoriesBloc..getCategories(token);
+    }
+  }
+
   void _startCastDiscover() async {
-    await _videoViewController.startCastDiscovery();
+    await _videoViewController.startRendererScanning();
     setState(() {
       getCastDeviceBtnEnabled = true;
     });
   }
 
-  void _getCastDevices() async {
-    Map<dynamic, dynamic> castDevices =
-        await _videoViewController.getCastDevices();
-    if (castDevices != null && castDevices.length > 0) {
-      String selectedCastDeviceName = await showDialog(
+  void _getRendererDevices() async {
+    var castDevices = await _videoViewController.getRendererDevices();
+    //
+    if (castDevices != null && castDevices.isNotEmpty) {
+      var selectedCastDeviceName = await showDialog(
         context: context,
         builder: (BuildContext context) {
           return AlertDialog(
-            title: Text("Select Cast Device"),
+            title: Text('Display Devices'),
             content: Container(
               width: double.maxFinite,
               height: 250,
@@ -518,42 +492,41 @@ class _VlcPlayerState extends State<VlcPlayerWidget> {
           );
         },
       );
-      await _videoViewController.startCasting(
-        selectedCastDeviceName,
-      );
+      await _videoViewController.castToRenderer(selectedCastDeviceName);
     } else {
-      _scaffoldKey.currentState
-          .showSnackBar(SnackBar(content: Text("No Cast Device Found!")));
+      Scaffold.of(context)
+          .showSnackBar(SnackBar(content: Text('No Display Device Found!')));
     }
   }
 
   void _startPLayerTimer() {
     pTimer = Timer.periodic(Duration(seconds: 1), (Timer timer) {
-      String state = _videoViewController.playingState.toString();
       if (this.mounted) {
+        String state = _videoViewController.value.playingState.toString();
         setState(() {
-          if (state == "PlayingState.PLAYING" &&
-              sliderValue < _videoViewController.duration.inSeconds) {
-            sliderValue = _videoViewController.position.inSeconds.toDouble();
+          if (state == "PlayingState.playing" &&
+              sliderValue < _videoViewController.value.duration.inSeconds) {
+            sliderValue =
+                _videoViewController.value.position.inSeconds.toDouble();
           }
-          switch (_videoViewController.playingState) {
-            case PlayingState.PLAYING:
+          switch (_videoViewController.value.playingState.toString()) {
+            case "PlayingState.playing":
               onError = false;
               onBuffer = false;
               break;
-            case PlayingState.PAUSED:
+            case "PlayingState.paused":
               onError = false;
               onBuffer = false;
               break;
-            case PlayingState.STOPPED:
+            case "PlayingState.stopped":
               onError = false;
               onBuffer = false;
               break;
-            case PlayingState.BUFFERING:
+            case "PlayingState.buffering":
               onError = false;
               onBuffer = true;
               break;
-            case PlayingState.ERROR:
+            case "PlayingState.error":
               onError = true;
               onBuffer = false;
               break;

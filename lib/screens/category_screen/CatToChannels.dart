@@ -1,11 +1,8 @@
 import 'package:flutter/material.dart';
-import 'package:mobile/api_bloc/get_channels_bloc.dart';
 import 'package:mobile/models/channels/channel_response.dart';
-import 'package:mobile/models/channels/channels.dart';
 import 'package:mobile/repositories/Repositories.dart';
 import 'package:mobile/screens/home_screen/widgets/channel_grid.dart';
 import 'package:mobile/screens/home_screen/widgets/channel_list.dart';
-import 'package:mobile/screens/home_screen/widgets/home_body.dart';
 import 'package:mobile/theme/Colors.dart' as Style;
 import 'package:mobile/utilities/constants.dart';
 import 'package:shared_preferences/shared_preferences.dart';
@@ -13,7 +10,9 @@ import 'package:shared_preferences/shared_preferences.dart';
 class CatToChannels extends StatefulWidget {
   final catId;
   final catName;
+
   CatToChannels({Key key, this.catId, this.catName}) : super(key: key);
+
   @override
   _CatToChannelsState createState() => _CatToChannelsState();
 }
@@ -37,10 +36,12 @@ class _CatToChannelsState extends State<CatToChannels> {
           isLoading = false;
         });
       }).catchError((onError) {
-        Constants.showToast(context, onError.toString());
-        setState(() {
-          isLoading = false;
-        });
+        if (!mounted) {
+          Constants.showToast(context, onError.toString());
+          setState(() {
+            isLoading = false;
+          });
+        }
       });
     }).catchError((onError) {
       Constants.showToast(context, "You need to login to perform this action.");
@@ -89,8 +90,9 @@ class _CatToChannelsState extends State<CatToChannels> {
         body: FutureBuilder<bool>(
           future: _getIsList(),
           builder: (BuildContext context, AsyncSnapshot<bool> snap) {
-            return isLoading ? _buildLoadingWidget()
-            : _buildChannelsWidget(snap);
+            return isLoading
+                ? _buildLoadingWidget()
+                : _buildChannelsWidget(snap);
           },
         ),
       ),
@@ -124,7 +126,7 @@ class _CatToChannelsState extends State<CatToChannels> {
             width: 25.0,
             child: CircularProgressIndicator(
               valueColor:
-              AlwaysStoppedAnimation<Color>(Style.Colors.primaryColor),
+                  AlwaysStoppedAnimation<Color>(Style.Colors.primaryColor),
               strokeWidth: 4.0,
             ),
           )

@@ -1,17 +1,16 @@
 import 'package:flutter/material.dart';
-import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:mobile/api_bloc/get_activity_bloc.dart';
 import 'package:mobile/models/activity/activity_response.dart';
-import 'package:mobile/screens/main_screen/bloc/main_bloc.dart';
 import 'package:mobile/theme/Colors.dart' as Style;
-import 'package:flutter_svg/flutter_svg.dart';
 import 'package:mobile/utilities/constants.dart';
 import 'package:package_info/package_info.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 class AboutScreen extends StatefulWidget {
   final BuildContext context;
+
   AboutScreen({Key key, this.context}) : super(key: key);
+
   @override
   _AboutScreenState createState() => _AboutScreenState();
 }
@@ -20,6 +19,7 @@ class _AboutScreenState extends State<AboutScreen> {
   Future<SharedPreferences> prefs = SharedPreferences.getInstance();
   String token;
   String userEmail;
+  bool showAds = true;
 
   PackageInfo _packageInfo = PackageInfo(
     appName: 'Unknown',
@@ -41,6 +41,13 @@ class _AboutScreenState extends State<AboutScreen> {
     super.initState();
     prefs.then((value) {
       token = value.getString(Constants.USER_TOKEN);
+      if(token == null) {
+        prefs.then((ads) {
+          if (ads != null && ads.getBool('showAds') == false) {
+            showAds = false;
+          }
+        });
+      }
       userEmail = value.getString(Constants.USER_EMAIL);
       activityBloc..getActivity(token);
     }).catchError((onError) {
@@ -56,7 +63,7 @@ class _AboutScreenState extends State<AboutScreen> {
       appBar: AppBar(
         backgroundColor: Style.Colors.primaryColor,
         centerTitle: true,
-        title: Text("Informations"),
+        title: Text("About SageIPTV"),
       ),
       body: StreamBuilder<ActivityResponse>(
         stream: activityBloc.subject.stream,
@@ -77,10 +84,7 @@ class _AboutScreenState extends State<AboutScreen> {
                         right: 50,
                         bottom: 20,
                       ),
-                      child: SvgPicture.asset(
-                        Constants.LOGO_NAME,
-                        semanticsLabel: 'Sage iptv Logo',
-                      ),
+                      child: Image.asset(Constants.LOGO_NAME),
                     ),
                     SizedBox(
                       height: 40,
@@ -106,7 +110,8 @@ class _AboutScreenState extends State<AboutScreen> {
                       height: 20,
                     ),
                     Text(
-                      snapshot.data.activity.isActivated
+                      (!snapshot.data.isGuestUser &&
+                              snapshot.data.activity.isActivated) || (snapshot.data.isGuestUser && !showAds)
                           ? "Premium Access"
                           : "Free Access",
                       style: TextStyle(

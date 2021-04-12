@@ -1,0 +1,597 @@
+-- Merging decision tree log ---
+manifest
+ADDED from /Users/shadhin/AndroidStudioProjects/sageiptv-flutter/android/app/src/main/AndroidManifest.xml:1:1-64:12
+INJECTED from /Users/shadhin/AndroidStudioProjects/sageiptv-flutter/android/app/src/main/AndroidManifest.xml:1:1-64:12
+INJECTED from /Users/shadhin/AndroidStudioProjects/sageiptv-flutter/android/app/src/main/AndroidManifest.xml:1:1-64:12
+INJECTED from /Users/shadhin/AndroidStudioProjects/sageiptv-flutter/android/app/src/main/AndroidManifest.xml:1:1-64:12
+MERGED from /Users/shadhin/AndroidStudioProjects/sageiptv-flutter/android/app/src/main/AndroidManifest.xml:1:1-64:12
+MERGED from [:file_picker] /Users/shadhin/AndroidStudioProjects/sageiptv-flutter/build/file_picker/intermediates/library_manifest/debug/AndroidManifest.xml:2:1-17:12
+MERGED from [:hexcolor] /Users/shadhin/AndroidStudioProjects/sageiptv-flutter/build/hexcolor/intermediates/library_manifest/debug/AndroidManifest.xml:2:1-7:12
+MERGED from [:sqflite] /Users/shadhin/AndroidStudioProjects/sageiptv-flutter/build/sqflite/intermediates/library_manifest/debug/AndroidManifest.xml:2:1-7:12
+MERGED from [:package_info] /Users/shadhin/AndroidStudioProjects/sageiptv-flutter/build/package_info/intermediates/library_manifest/debug/AndroidManifest.xml:2:1-7:12
+MERGED from [:flutter_vlc_player] /Users/shadhin/AndroidStudioProjects/sageiptv-flutter/build/flutter_vlc_player/intermediates/library_manifest/debug/AndroidManifest.xml:2:1-7:12
+MERGED from [:wakelock] /Users/shadhin/AndroidStudioProjects/sageiptv-flutter/build/wakelock/intermediates/library_manifest/debug/AndroidManifest.xml:2:1-7:12
+MERGED from [:flutter_plugin_android_lifecycle] /Users/shadhin/AndroidStudioProjects/sageiptv-flutter/build/flutter_plugin_android_lifecycle/intermediates/library_manifest/debug/AndroidManifest.xml:2:1-7:12
+MERGED from [:path_provider] /Users/shadhin/AndroidStudioProjects/sageiptv-flutter/build/path_provider/intermediates/library_manifest/debug/AndroidManifest.xml:2:1-7:12
+MERGED from [:permission_handler] /Users/shadhin/AndroidStudioProjects/sageiptv-flutter/build/permission_handler/intermediates/library_manifest/debug/AndroidManifest.xml:2:1-7:12
+MERGED from [:in_app_purchase] /Users/shadhin/AndroidStudioProjects/sageiptv-flutter/build/in_app_purchase/intermediates/library_manifest/debug/AndroidManifest.xml:2:1-7:12
+MERGED from [:shared_preferences] /Users/shadhin/AndroidStudioProjects/sageiptv-flutter/build/shared_preferences/intermediates/library_manifest/debug/AndroidManifest.xml:2:1-7:12
+MERGED from [:flutter_stetho] /Users/shadhin/AndroidStudioProjects/sageiptv-flutter/build/flutter_stetho/intermediates/library_manifest/debug/AndroidManifest.xml:2:1-7:12
+MERGED from [:admob_flutter] /Users/shadhin/AndroidStudioProjects/sageiptv-flutter/build/admob_flutter/intermediates/library_manifest/debug/AndroidManifest.xml:2:1-9:12
+MERGED from [androidx.multidex:multidex:2.0.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/92e3b243ecb0f0770afa98d86b3df319/multidex-2.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.appcompat:appcompat:1.2.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/12a7a42a8df2d1a3949272a54d449e35/appcompat-1.2.0/AndroidManifest.xml:17:1-24:12
+MERGED from [org.videolan.android:libvlc-all:3.3.2] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/d9f0b086526b8fecd4d0343a0e159a6e/jetified-libvlc-all-3.3.2/AndroidManifest.xml:2:1-11:12
+MERGED from [androidx.legacy:legacy-support-v4:1.0.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/aa857fcef5067fac0eb60c78ba34c63d/legacy-support-v4-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [com.google.firebase:firebase-ads:19.1.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/1e8b0c242a9d2138261c49b8ec864051/jetified-firebase-ads-19.1.0/AndroidManifest.xml:2:1-9:12
+MERGED from [com.google.android.gms:play-services-ads:19.1.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/5fe34e993348badbfc194a72653c5792/jetified-play-services-ads-19.1.0/AndroidManifest.xml:17:1-25:12
+MERGED from [com.google.android.gms:play-services-gass:19.1.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/a2e94088aba26a0572d930f9b485e85c/jetified-play-services-gass-19.1.0/AndroidManifest.xml:2:1-9:12
+MERGED from [com.google.firebase:firebase-analytics:17.2.2] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/222d53ee383b39adeaca1be442c1546d/jetified-firebase-analytics-17.2.2/AndroidManifest.xml:2:1-9:12
+MERGED from [com.google.android.gms:play-services-measurement:17.2.2] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/49d015c08dc2f3000b534f23f94686a0/jetified-play-services-measurement-17.2.2/AndroidManifest.xml:17:1-55:12
+MERGED from [com.google.android.gms:play-services-measurement-api:17.2.2] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/e875a344be71c2e63e05bb510d6104a1/jetified-play-services-measurement-api-17.2.2/AndroidManifest.xml:17:1-36:12
+MERGED from [com.google.android.gms:play-services-measurement-sdk:17.2.2] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/7d9ba62295c8fc63272c786235ffad04/jetified-play-services-measurement-sdk-17.2.2/AndroidManifest.xml:17:1-25:12
+MERGED from [com.google.android.gms:play-services-measurement-impl:17.2.2] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/cb21773f06d11953e237aa51c189e460/jetified-play-services-measurement-impl-17.2.2/AndroidManifest.xml:17:1-40:12
+MERGED from [com.google.android.gms:play-services-ads-identifier:17.0.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/2cae455ca42e352170d18c010b16c759/jetified-play-services-ads-identifier-17.0.0/AndroidManifest.xml:17:1-24:12
+MERGED from [com.google.android.gms:play-services-ads-lite:19.1.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/adf1fc818f707af66ff3d6c0302c10a1/jetified-play-services-ads-lite-19.1.0/AndroidManifest.xml:17:1-42:12
+MERGED from [com.google.firebase:firebase-iid:20.0.2] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/9a95ff36495c3a146044be6f07217743/jetified-firebase-iid-20.0.2/AndroidManifest.xml:17:1-47:12
+MERGED from [com.google.firebase:firebase-common:19.3.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/b050c3b0bf777858b790ec5bef7df007/jetified-firebase-common-19.3.0/AndroidManifest.xml:15:1-39:12
+MERGED from [com.google.firebase:firebase-iid-interop:17.0.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/09824f809905ca0aa7232b68ca1f8f9f/jetified-firebase-iid-interop-17.0.0/AndroidManifest.xml:2:1-10:12
+MERGED from [com.google.android.gms:play-services-base:17.0.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/5eb8ef3cd4b612f277d438f3083d259f/jetified-play-services-base-17.0.0/AndroidManifest.xml:17:1-29:12
+MERGED from [com.google.android.gms:play-services-tasks:17.0.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/ef6cf3b626368a4592d32f6f8ff01d42/jetified-play-services-tasks-17.0.0/AndroidManifest.xml:2:1-9:12
+MERGED from [com.google.android.gms:play-services-measurement-sdk-api:17.2.2] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/bcf3216761d53629c36ef6893ff30001/jetified-play-services-measurement-sdk-api-17.2.2/AndroidManifest.xml:17:1-27:12
+MERGED from [com.google.android.gms:play-services-measurement-base:17.2.2] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/deefedd34da018ef7e3b374ce3cff54c/jetified-play-services-measurement-base-17.2.2/AndroidManifest.xml:2:1-9:12
+MERGED from [com.google.android.gms:play-services-stats:17.0.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/3c176b34b19bdce411f074e066332d2c/jetified-play-services-stats-17.0.0/AndroidManifest.xml:2:1-9:12
+MERGED from [com.google.firebase:firebase-measurement-connector:18.0.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/927189d81d730035a5505bdb81b944ec/jetified-firebase-measurement-connector-18.0.0/AndroidManifest.xml:17:1-25:12
+MERGED from [com.google.android.gms:play-services-basement:17.0.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/98eba6d70b8a97de466c60e0c1ff4801/jetified-play-services-basement-17.0.0/AndroidManifest.xml:17:1-28:12
+MERGED from [androidx.fragment:fragment:1.1.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/ff38e10a9511bb9262b36410a294db95/fragment-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.appcompat:appcompat-resources:1.2.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/43bd053344dd91889caa765b4d03efcf/jetified-appcompat-resources-1.2.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.browser:browser:1.0.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/8090ad7e8fedd4062e79d3334606b149/browser-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.legacy:legacy-support-core-ui:1.0.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/62b42771574550f7c60fb8090211772d/legacy-support-core-ui-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.drawerlayout:drawerlayout:1.0.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/1d758cb9ab12ad6092399d559f7f5aba/drawerlayout-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.media:media:1.0.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/762830d0d322c321ea30a997e5fb244d/media-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/6a9ba58fa3bc7f62d1378a3eb93d4017/legacy-support-core-utils-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.viewpager:viewpager:1.0.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/6c8d19400b7f90767a40bf848d545c16/viewpager-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.loader:loader:1.0.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/8dbb9132b1fb53fd4fbb93eaf077875c/loader-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.activity:activity:1.0.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/c3dea5666a6bf4ec85e7958faa8721cd/jetified-activity-1.0.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/1e12a013c874f47e3318ff7cbcb96164/vectordrawable-animated-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/8536fa4b2f40145e5653a8084e46a57b/vectordrawable-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.0.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/3b340202e6e96084fa364bee26a8acfe/coordinatorlayout-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.slidingpanelayout:slidingpanelayout:1.0.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/12ff3bf4931c6ee0e182bbcefc5a1cfe/slidingpanelayout-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.customview:customview:1.0.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/e43a985b08a652886ef802cf14a111c7/customview-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.swiperefreshlayout:swiperefreshlayout:1.0.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/8092df27876235e212dfd26626ab1ebc/swiperefreshlayout-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.asynclayoutinflater:asynclayoutinflater:1.0.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/754722de293e99795dfef034937daf8d/asynclayoutinflater-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.core:core:1.3.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/cf7189267266c6acda2887767e1b5ccd/core-1.3.0/AndroidManifest.xml:17:1-26:12
+MERGED from [com.facebook.stetho:stetho:1.5.1] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/ba830bc579258b1f976519398757af29/jetified-stetho-1.5.1/AndroidManifest.xml:2:1-13:12
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.2.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/a6cdbfefa023edab71d0e17a210a04ea/lifecycle-runtime-2.2.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.savedstate:savedstate:1.0.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/54b0365c12e9e963d0a6847a964a4644/jetified-savedstate-1.0.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.0.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/f814c49c4e6d427ba2071c2724ae0c93/lifecycle-livedata-2.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.0.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/fdf32433e1a6a6a1a59c5f19e6604e1d/lifecycle-livedata-core-2.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/63375a8602e663a8c50b61d57bebad9d/cursoradapter-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.arch.core:core-runtime:2.0.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/a8796c967b3c0d3b92f93a3b9f68bb69/core-runtime-2.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/bc4f4858855e039c57c15500877bf525/versionedparcelable-1.1.0/AndroidManifest.xml:17:1-27:12
+MERGED from [androidx.documentfile:documentfile:1.0.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/d3a0c526675defaec83a58f88616d673/documentfile-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/83186ecf5c8ddeae84db330840a1a96d/localbroadcastmanager-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.print:print:1.0.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/86c784bf68d2d55319264b405834eb0f/print-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.interpolator:interpolator:1.0.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/1b095822d1b8a91797ad223c378ae9e6/interpolator-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.1.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/5c0c439dd771074d966cf4cb84a1b1ef/lifecycle-viewmodel-2.1.0/AndroidManifest.xml:17:1-22:12
+MERGED from [com.google.firebase:firebase-components:16.0.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/de13af572785601881b3c5c663904858/jetified-firebase-components-16.0.0/AndroidManifest.xml:15:1-23:12
+MERGED from [com.android.billingclient:billing:3.0.2] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/894dd4bce4de1da480e5cfdf345162b2/jetified-billing-3.0.2/AndroidManifest.xml:2:1-24:12
+MERGED from [com.google.android.gms:play-services-ads-base:19.1.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/48c90913d70ad6b7539291b2deda23f7/jetified-play-services-ads-base-19.1.0/AndroidManifest.xml:2:1-9:12
+INJECTED from /Users/shadhin/AndroidStudioProjects/sageiptv-flutter/android/app/src/debug/AndroidManifest.xml:1:1-7:12
+INJECTED from /Users/shadhin/AndroidStudioProjects/sageiptv-flutter/android/app/src/debug/AndroidManifest.xml:1:1-7:12
+INJECTED from /Users/shadhin/AndroidStudioProjects/sageiptv-flutter/android/app/src/debug/AndroidManifest.xml:1:1-7:12
+	package
+		ADDED from /Users/shadhin/AndroidStudioProjects/sageiptv-flutter/android/app/src/main/AndroidManifest.xml:2:5-33
+		INJECTED from /Users/shadhin/AndroidStudioProjects/sageiptv-flutter/android/app/src/main/AndroidManifest.xml
+		INJECTED from /Users/shadhin/AndroidStudioProjects/sageiptv-flutter/android/app/src/debug/AndroidManifest.xml
+	android:versionName
+		INJECTED from /Users/shadhin/AndroidStudioProjects/sageiptv-flutter/android/app/src/main/AndroidManifest.xml
+		ADDED from /Users/shadhin/AndroidStudioProjects/sageiptv-flutter/android/app/src/main/AndroidManifest.xml:1:1-64:12
+		INJECTED from /Users/shadhin/AndroidStudioProjects/sageiptv-flutter/android/app/src/debug/AndroidManifest.xml
+	android:versionCode
+		INJECTED from /Users/shadhin/AndroidStudioProjects/sageiptv-flutter/android/app/src/main/AndroidManifest.xml
+		ADDED from /Users/shadhin/AndroidStudioProjects/sageiptv-flutter/android/app/src/main/AndroidManifest.xml:1:1-64:12
+		INJECTED from /Users/shadhin/AndroidStudioProjects/sageiptv-flutter/android/app/src/debug/AndroidManifest.xml
+	xmlns:android
+		ADDED from /Users/shadhin/AndroidStudioProjects/sageiptv-flutter/android/app/src/main/AndroidManifest.xml:1:11-69
+uses-permission#android.permission.INTERNET
+ADDED from /Users/shadhin/AndroidStudioProjects/sageiptv-flutter/android/app/src/main/AndroidManifest.xml:9:5-67
+MERGED from /Users/shadhin/AndroidStudioProjects/sageiptv-flutter/android/app/src/main/AndroidManifest.xml:9:5-67
+MERGED from /Users/shadhin/AndroidStudioProjects/sageiptv-flutter/android/app/src/main/AndroidManifest.xml:9:5-67
+MERGED from [:admob_flutter] /Users/shadhin/AndroidStudioProjects/sageiptv-flutter/build/admob_flutter/intermediates/library_manifest/debug/AndroidManifest.xml:7:5-67
+MERGED from [:admob_flutter] /Users/shadhin/AndroidStudioProjects/sageiptv-flutter/build/admob_flutter/intermediates/library_manifest/debug/AndroidManifest.xml:7:5-67
+MERGED from [com.google.android.gms:play-services-measurement:17.2.2] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/49d015c08dc2f3000b534f23f94686a0/jetified-play-services-measurement-17.2.2/AndroidManifest.xml:23:5-67
+MERGED from [com.google.android.gms:play-services-measurement:17.2.2] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/49d015c08dc2f3000b534f23f94686a0/jetified-play-services-measurement-17.2.2/AndroidManifest.xml:23:5-67
+MERGED from [com.google.android.gms:play-services-measurement-api:17.2.2] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/e875a344be71c2e63e05bb510d6104a1/jetified-play-services-measurement-api-17.2.2/AndroidManifest.xml:22:5-67
+MERGED from [com.google.android.gms:play-services-measurement-api:17.2.2] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/e875a344be71c2e63e05bb510d6104a1/jetified-play-services-measurement-api-17.2.2/AndroidManifest.xml:22:5-67
+MERGED from [com.google.android.gms:play-services-measurement-impl:17.2.2] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/cb21773f06d11953e237aa51c189e460/jetified-play-services-measurement-impl-17.2.2/AndroidManifest.xml:23:5-67
+MERGED from [com.google.android.gms:play-services-measurement-impl:17.2.2] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/cb21773f06d11953e237aa51c189e460/jetified-play-services-measurement-impl-17.2.2/AndroidManifest.xml:23:5-67
+MERGED from [com.google.android.gms:play-services-ads-lite:19.1.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/adf1fc818f707af66ff3d6c0302c10a1/jetified-play-services-ads-lite-19.1.0/AndroidManifest.xml:23:5-67
+MERGED from [com.google.android.gms:play-services-ads-lite:19.1.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/adf1fc818f707af66ff3d6c0302c10a1/jetified-play-services-ads-lite-19.1.0/AndroidManifest.xml:23:5-67
+MERGED from [com.google.firebase:firebase-iid:20.0.2] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/9a95ff36495c3a146044be6f07217743/jetified-firebase-iid-20.0.2/AndroidManifest.xml:23:5-67
+MERGED from [com.google.firebase:firebase-iid:20.0.2] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/9a95ff36495c3a146044be6f07217743/jetified-firebase-iid-20.0.2/AndroidManifest.xml:23:5-67
+MERGED from [com.google.android.gms:play-services-measurement-sdk-api:17.2.2] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/bcf3216761d53629c36ef6893ff30001/jetified-play-services-measurement-sdk-api-17.2.2/AndroidManifest.xml:23:5-67
+MERGED from [com.google.android.gms:play-services-measurement-sdk-api:17.2.2] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/bcf3216761d53629c36ef6893ff30001/jetified-play-services-measurement-sdk-api-17.2.2/AndroidManifest.xml:23:5-67
+	android:name
+		ADDED from /Users/shadhin/AndroidStudioProjects/sageiptv-flutter/android/app/src/main/AndroidManifest.xml:9:22-64
+uses-permission#android.permission.WRITE_EXTERNAL_STORAGE
+ADDED from /Users/shadhin/AndroidStudioProjects/sageiptv-flutter/android/app/src/main/AndroidManifest.xml:10:5-80
+	android:name
+		ADDED from /Users/shadhin/AndroidStudioProjects/sageiptv-flutter/android/app/src/main/AndroidManifest.xml:10:22-78
+uses-permission#android.permission.READ_EXTERNAL_STORAGE
+ADDED from /Users/shadhin/AndroidStudioProjects/sageiptv-flutter/android/app/src/main/AndroidManifest.xml:11:5-79
+MERGED from [:file_picker] /Users/shadhin/AndroidStudioProjects/sageiptv-flutter/build/file_picker/intermediates/library_manifest/debug/AndroidManifest.xml:7:5-80
+MERGED from [:file_picker] /Users/shadhin/AndroidStudioProjects/sageiptv-flutter/build/file_picker/intermediates/library_manifest/debug/AndroidManifest.xml:7:5-80
+	android:name
+		ADDED from /Users/shadhin/AndroidStudioProjects/sageiptv-flutter/android/app/src/main/AndroidManifest.xml:11:22-77
+application
+ADDED from /Users/shadhin/AndroidStudioProjects/sageiptv-flutter/android/app/src/main/AndroidManifest.xml:13:5-63:19
+MERGED from [com.google.firebase:firebase-ads:19.1.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/1e8b0c242a9d2138261c49b8ec864051/jetified-firebase-ads-19.1.0/AndroidManifest.xml:7:5-20
+MERGED from [com.google.firebase:firebase-ads:19.1.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/1e8b0c242a9d2138261c49b8ec864051/jetified-firebase-ads-19.1.0/AndroidManifest.xml:7:5-20
+MERGED from [com.google.android.gms:play-services-gass:19.1.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/a2e94088aba26a0572d930f9b485e85c/jetified-play-services-gass-19.1.0/AndroidManifest.xml:7:5-20
+MERGED from [com.google.android.gms:play-services-gass:19.1.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/a2e94088aba26a0572d930f9b485e85c/jetified-play-services-gass-19.1.0/AndroidManifest.xml:7:5-20
+MERGED from [com.google.firebase:firebase-analytics:17.2.2] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/222d53ee383b39adeaca1be442c1546d/jetified-firebase-analytics-17.2.2/AndroidManifest.xml:7:5-20
+MERGED from [com.google.firebase:firebase-analytics:17.2.2] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/222d53ee383b39adeaca1be442c1546d/jetified-firebase-analytics-17.2.2/AndroidManifest.xml:7:5-20
+MERGED from [com.google.android.gms:play-services-measurement:17.2.2] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/49d015c08dc2f3000b534f23f94686a0/jetified-play-services-measurement-17.2.2/AndroidManifest.xml:28:5-53:19
+MERGED from [com.google.android.gms:play-services-measurement:17.2.2] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/49d015c08dc2f3000b534f23f94686a0/jetified-play-services-measurement-17.2.2/AndroidManifest.xml:28:5-53:19
+MERGED from [com.google.android.gms:play-services-measurement-api:17.2.2] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/e875a344be71c2e63e05bb510d6104a1/jetified-play-services-measurement-api-17.2.2/AndroidManifest.xml:26:5-34:19
+MERGED from [com.google.android.gms:play-services-measurement-api:17.2.2] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/e875a344be71c2e63e05bb510d6104a1/jetified-play-services-measurement-api-17.2.2/AndroidManifest.xml:26:5-34:19
+MERGED from [com.google.android.gms:play-services-measurement-sdk:17.2.2] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/7d9ba62295c8fc63272c786235ffad04/jetified-play-services-measurement-sdk-17.2.2/AndroidManifest.xml:22:5-23:19
+MERGED from [com.google.android.gms:play-services-measurement-sdk:17.2.2] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/7d9ba62295c8fc63272c786235ffad04/jetified-play-services-measurement-sdk-17.2.2/AndroidManifest.xml:22:5-23:19
+MERGED from [com.google.android.gms:play-services-measurement-impl:17.2.2] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/cb21773f06d11953e237aa51c189e460/jetified-play-services-measurement-impl-17.2.2/AndroidManifest.xml:28:5-38:19
+MERGED from [com.google.android.gms:play-services-measurement-impl:17.2.2] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/cb21773f06d11953e237aa51c189e460/jetified-play-services-measurement-impl-17.2.2/AndroidManifest.xml:28:5-38:19
+MERGED from [com.google.android.gms:play-services-ads-identifier:17.0.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/2cae455ca42e352170d18c010b16c759/jetified-play-services-ads-identifier-17.0.0/AndroidManifest.xml:22:5-20
+MERGED from [com.google.android.gms:play-services-ads-identifier:17.0.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/2cae455ca42e352170d18c010b16c759/jetified-play-services-ads-identifier-17.0.0/AndroidManifest.xml:22:5-20
+MERGED from [com.google.android.gms:play-services-ads-lite:19.1.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/adf1fc818f707af66ff3d6c0302c10a1/jetified-play-services-ads-lite-19.1.0/AndroidManifest.xml:26:5-40:19
+MERGED from [com.google.android.gms:play-services-ads-lite:19.1.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/adf1fc818f707af66ff3d6c0302c10a1/jetified-play-services-ads-lite-19.1.0/AndroidManifest.xml:26:5-40:19
+MERGED from [com.google.firebase:firebase-iid:20.0.2] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/9a95ff36495c3a146044be6f07217743/jetified-firebase-iid-20.0.2/AndroidManifest.xml:28:5-45:19
+MERGED from [com.google.firebase:firebase-iid:20.0.2] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/9a95ff36495c3a146044be6f07217743/jetified-firebase-iid-20.0.2/AndroidManifest.xml:28:5-45:19
+MERGED from [com.google.firebase:firebase-common:19.3.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/b050c3b0bf777858b790ec5bef7df007/jetified-firebase-common-19.3.0/AndroidManifest.xml:25:5-37:19
+MERGED from [com.google.firebase:firebase-common:19.3.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/b050c3b0bf777858b790ec5bef7df007/jetified-firebase-common-19.3.0/AndroidManifest.xml:25:5-37:19
+MERGED from [com.google.firebase:firebase-iid-interop:17.0.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/09824f809905ca0aa7232b68ca1f8f9f/jetified-firebase-iid-interop-17.0.0/AndroidManifest.xml:7:5-8:19
+MERGED from [com.google.firebase:firebase-iid-interop:17.0.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/09824f809905ca0aa7232b68ca1f8f9f/jetified-firebase-iid-interop-17.0.0/AndroidManifest.xml:7:5-8:19
+MERGED from [com.google.android.gms:play-services-base:17.0.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/5eb8ef3cd4b612f277d438f3083d259f/jetified-play-services-base-17.0.0/AndroidManifest.xml:22:5-27:19
+MERGED from [com.google.android.gms:play-services-base:17.0.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/5eb8ef3cd4b612f277d438f3083d259f/jetified-play-services-base-17.0.0/AndroidManifest.xml:22:5-27:19
+MERGED from [com.google.android.gms:play-services-tasks:17.0.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/ef6cf3b626368a4592d32f6f8ff01d42/jetified-play-services-tasks-17.0.0/AndroidManifest.xml:7:5-20
+MERGED from [com.google.android.gms:play-services-tasks:17.0.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/ef6cf3b626368a4592d32f6f8ff01d42/jetified-play-services-tasks-17.0.0/AndroidManifest.xml:7:5-20
+MERGED from [com.google.android.gms:play-services-measurement-base:17.2.2] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/deefedd34da018ef7e3b374ce3cff54c/jetified-play-services-measurement-base-17.2.2/AndroidManifest.xml:7:5-20
+MERGED from [com.google.android.gms:play-services-measurement-base:17.2.2] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/deefedd34da018ef7e3b374ce3cff54c/jetified-play-services-measurement-base-17.2.2/AndroidManifest.xml:7:5-20
+MERGED from [com.google.android.gms:play-services-stats:17.0.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/3c176b34b19bdce411f074e066332d2c/jetified-play-services-stats-17.0.0/AndroidManifest.xml:7:5-20
+MERGED from [com.google.android.gms:play-services-stats:17.0.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/3c176b34b19bdce411f074e066332d2c/jetified-play-services-stats-17.0.0/AndroidManifest.xml:7:5-20
+MERGED from [com.google.firebase:firebase-measurement-connector:18.0.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/927189d81d730035a5505bdb81b944ec/jetified-firebase-measurement-connector-18.0.0/AndroidManifest.xml:22:5-23:19
+MERGED from [com.google.firebase:firebase-measurement-connector:18.0.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/927189d81d730035a5505bdb81b944ec/jetified-firebase-measurement-connector-18.0.0/AndroidManifest.xml:22:5-23:19
+MERGED from [com.google.android.gms:play-services-basement:17.0.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/98eba6d70b8a97de466c60e0c1ff4801/jetified-play-services-basement-17.0.0/AndroidManifest.xml:22:5-26:19
+MERGED from [com.google.android.gms:play-services-basement:17.0.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/98eba6d70b8a97de466c60e0c1ff4801/jetified-play-services-basement-17.0.0/AndroidManifest.xml:22:5-26:19
+MERGED from [androidx.core:core:1.3.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/cf7189267266c6acda2887767e1b5ccd/core-1.3.0/AndroidManifest.xml:24:5-89
+MERGED from [androidx.core:core:1.3.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/cf7189267266c6acda2887767e1b5ccd/core-1.3.0/AndroidManifest.xml:24:5-89
+MERGED from [com.facebook.stetho:stetho:1.5.1] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/ba830bc579258b1f976519398757af29/jetified-stetho-1.5.1/AndroidManifest.xml:11:5-20
+MERGED from [com.facebook.stetho:stetho:1.5.1] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/ba830bc579258b1f976519398757af29/jetified-stetho-1.5.1/AndroidManifest.xml:11:5-20
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/bc4f4858855e039c57c15500877bf525/versionedparcelable-1.1.0/AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/bc4f4858855e039c57c15500877bf525/versionedparcelable-1.1.0/AndroidManifest.xml:24:5-25:19
+MERGED from [com.android.billingclient:billing:3.0.2] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/894dd4bce4de1da480e5cfdf345162b2/jetified-billing-3.0.2/AndroidManifest.xml:12:5-22:19
+MERGED from [com.android.billingclient:billing:3.0.2] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/894dd4bce4de1da480e5cfdf345162b2/jetified-billing-3.0.2/AndroidManifest.xml:12:5-22:19
+MERGED from [com.google.android.gms:play-services-ads-base:19.1.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/48c90913d70ad6b7539291b2deda23f7/jetified-play-services-ads-base-19.1.0/AndroidManifest.xml:7:5-20
+MERGED from [com.google.android.gms:play-services-ads-base:19.1.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/48c90913d70ad6b7539291b2deda23f7/jetified-play-services-ads-base-19.1.0/AndroidManifest.xml:7:5-20
+	android:requestLegacyExternalStorage
+		ADDED from /Users/shadhin/AndroidStudioProjects/sageiptv-flutter/android/app/src/main/AndroidManifest.xml:20:9-52
+	android:appComponentFactory
+		ADDED from [androidx.core:core:1.3.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/cf7189267266c6acda2887767e1b5ccd/core-1.3.0/AndroidManifest.xml:24:18-86
+	android:label
+		ADDED from /Users/shadhin/AndroidStudioProjects/sageiptv-flutter/android/app/src/main/AndroidManifest.xml:14:9-33
+	android:hardwareAccelerated
+		ADDED from /Users/shadhin/AndroidStudioProjects/sageiptv-flutter/android/app/src/main/AndroidManifest.xml:15:9-43
+	android:largeHeap
+		ADDED from /Users/shadhin/AndroidStudioProjects/sageiptv-flutter/android/app/src/main/AndroidManifest.xml:19:9-33
+	android:icon
+		ADDED from /Users/shadhin/AndroidStudioProjects/sageiptv-flutter/android/app/src/main/AndroidManifest.xml:17:9-43
+	android:networkSecurityConfig
+		ADDED from /Users/shadhin/AndroidStudioProjects/sageiptv-flutter/android/app/src/main/AndroidManifest.xml:21:9-61
+	android:usesCleartextTraffic
+		ADDED from /Users/shadhin/AndroidStudioProjects/sageiptv-flutter/android/app/src/main/AndroidManifest.xml:18:9-44
+	android:name
+		ADDED from /Users/shadhin/AndroidStudioProjects/sageiptv-flutter/android/app/src/main/AndroidManifest.xml:16:9-57
+uses-library#org.apache.http.legacy
+ADDED from /Users/shadhin/AndroidStudioProjects/sageiptv-flutter/android/app/src/main/AndroidManifest.xml:22:9-24:40
+	android:required
+		ADDED from /Users/shadhin/AndroidStudioProjects/sageiptv-flutter/android/app/src/main/AndroidManifest.xml:24:13-37
+	android:name
+		ADDED from /Users/shadhin/AndroidStudioProjects/sageiptv-flutter/android/app/src/main/AndroidManifest.xml:23:13-50
+activity#co.sageiptv.mobile.MainActivity
+ADDED from /Users/shadhin/AndroidStudioProjects/sageiptv-flutter/android/app/src/main/AndroidManifest.xml:25:9-53:20
+	android:launchMode
+		ADDED from /Users/shadhin/AndroidStudioProjects/sageiptv-flutter/android/app/src/main/AndroidManifest.xml:27:13-43
+	android:hardwareAccelerated
+		ADDED from /Users/shadhin/AndroidStudioProjects/sageiptv-flutter/android/app/src/main/AndroidManifest.xml:30:13-47
+	android:windowSoftInputMode
+		ADDED from /Users/shadhin/AndroidStudioProjects/sageiptv-flutter/android/app/src/main/AndroidManifest.xml:31:13-55
+	android:configChanges
+		ADDED from /Users/shadhin/AndroidStudioProjects/sageiptv-flutter/android/app/src/main/AndroidManifest.xml:29:13-163
+	android:theme
+		ADDED from /Users/shadhin/AndroidStudioProjects/sageiptv-flutter/android/app/src/main/AndroidManifest.xml:28:13-47
+	android:name
+		ADDED from /Users/shadhin/AndroidStudioProjects/sageiptv-flutter/android/app/src/main/AndroidManifest.xml:26:13-41
+meta-data#io.flutter.embedding.android.NormalTheme
+ADDED from /Users/shadhin/AndroidStudioProjects/sageiptv-flutter/android/app/src/main/AndroidManifest.xml:36:13-39:17
+	android:resource
+		ADDED from /Users/shadhin/AndroidStudioProjects/sageiptv-flutter/android/app/src/main/AndroidManifest.xml:38:15-52
+	android:name
+		ADDED from /Users/shadhin/AndroidStudioProjects/sageiptv-flutter/android/app/src/main/AndroidManifest.xml:37:15-70
+meta-data#io.flutter.embedding.android.SplashScreenDrawable
+ADDED from /Users/shadhin/AndroidStudioProjects/sageiptv-flutter/android/app/src/main/AndroidManifest.xml:45:13-48:17
+	android:resource
+		ADDED from /Users/shadhin/AndroidStudioProjects/sageiptv-flutter/android/app/src/main/AndroidManifest.xml:47:15-61
+	android:name
+		ADDED from /Users/shadhin/AndroidStudioProjects/sageiptv-flutter/android/app/src/main/AndroidManifest.xml:46:15-79
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from /Users/shadhin/AndroidStudioProjects/sageiptv-flutter/android/app/src/main/AndroidManifest.xml:49:13-52:29
+action#android.intent.action.MAIN
+ADDED from /Users/shadhin/AndroidStudioProjects/sageiptv-flutter/android/app/src/main/AndroidManifest.xml:50:17-68
+	android:name
+		ADDED from /Users/shadhin/AndroidStudioProjects/sageiptv-flutter/android/app/src/main/AndroidManifest.xml:50:25-66
+category#android.intent.category.LAUNCHER
+ADDED from /Users/shadhin/AndroidStudioProjects/sageiptv-flutter/android/app/src/main/AndroidManifest.xml:51:17-76
+	android:name
+		ADDED from /Users/shadhin/AndroidStudioProjects/sageiptv-flutter/android/app/src/main/AndroidManifest.xml:51:27-74
+meta-data#flutterEmbedding
+ADDED from /Users/shadhin/AndroidStudioProjects/sageiptv-flutter/android/app/src/main/AndroidManifest.xml:56:9-58:33
+	android:value
+		ADDED from /Users/shadhin/AndroidStudioProjects/sageiptv-flutter/android/app/src/main/AndroidManifest.xml:58:13-30
+	android:name
+		ADDED from /Users/shadhin/AndroidStudioProjects/sageiptv-flutter/android/app/src/main/AndroidManifest.xml:57:13-44
+meta-data#com.google.android.gms.ads.APPLICATION_ID
+ADDED from /Users/shadhin/AndroidStudioProjects/sageiptv-flutter/android/app/src/main/AndroidManifest.xml:60:9-62:69
+	android:value
+		ADDED from /Users/shadhin/AndroidStudioProjects/sageiptv-flutter/android/app/src/main/AndroidManifest.xml:62:13-67
+	android:name
+		ADDED from /Users/shadhin/AndroidStudioProjects/sageiptv-flutter/android/app/src/main/AndroidManifest.xml:61:13-69
+uses-sdk
+INJECTED from /Users/shadhin/AndroidStudioProjects/sageiptv-flutter/android/app/src/main/AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from /Users/shadhin/AndroidStudioProjects/sageiptv-flutter/android/app/src/main/AndroidManifest.xml
+INJECTED from /Users/shadhin/AndroidStudioProjects/sageiptv-flutter/android/app/src/main/AndroidManifest.xml
+MERGED from [:file_picker] /Users/shadhin/AndroidStudioProjects/sageiptv-flutter/build/file_picker/intermediates/library_manifest/debug/AndroidManifest.xml:5:5-44
+MERGED from [:file_picker] /Users/shadhin/AndroidStudioProjects/sageiptv-flutter/build/file_picker/intermediates/library_manifest/debug/AndroidManifest.xml:5:5-44
+MERGED from [:hexcolor] /Users/shadhin/AndroidStudioProjects/sageiptv-flutter/build/hexcolor/intermediates/library_manifest/debug/AndroidManifest.xml:5:5-44
+MERGED from [:hexcolor] /Users/shadhin/AndroidStudioProjects/sageiptv-flutter/build/hexcolor/intermediates/library_manifest/debug/AndroidManifest.xml:5:5-44
+MERGED from [:sqflite] /Users/shadhin/AndroidStudioProjects/sageiptv-flutter/build/sqflite/intermediates/library_manifest/debug/AndroidManifest.xml:5:5-44
+MERGED from [:sqflite] /Users/shadhin/AndroidStudioProjects/sageiptv-flutter/build/sqflite/intermediates/library_manifest/debug/AndroidManifest.xml:5:5-44
+MERGED from [:package_info] /Users/shadhin/AndroidStudioProjects/sageiptv-flutter/build/package_info/intermediates/library_manifest/debug/AndroidManifest.xml:5:5-44
+MERGED from [:package_info] /Users/shadhin/AndroidStudioProjects/sageiptv-flutter/build/package_info/intermediates/library_manifest/debug/AndroidManifest.xml:5:5-44
+MERGED from [:flutter_vlc_player] /Users/shadhin/AndroidStudioProjects/sageiptv-flutter/build/flutter_vlc_player/intermediates/library_manifest/debug/AndroidManifest.xml:5:5-44
+MERGED from [:flutter_vlc_player] /Users/shadhin/AndroidStudioProjects/sageiptv-flutter/build/flutter_vlc_player/intermediates/library_manifest/debug/AndroidManifest.xml:5:5-44
+MERGED from [:wakelock] /Users/shadhin/AndroidStudioProjects/sageiptv-flutter/build/wakelock/intermediates/library_manifest/debug/AndroidManifest.xml:5:5-44
+MERGED from [:wakelock] /Users/shadhin/AndroidStudioProjects/sageiptv-flutter/build/wakelock/intermediates/library_manifest/debug/AndroidManifest.xml:5:5-44
+MERGED from [:flutter_plugin_android_lifecycle] /Users/shadhin/AndroidStudioProjects/sageiptv-flutter/build/flutter_plugin_android_lifecycle/intermediates/library_manifest/debug/AndroidManifest.xml:5:5-44
+MERGED from [:flutter_plugin_android_lifecycle] /Users/shadhin/AndroidStudioProjects/sageiptv-flutter/build/flutter_plugin_android_lifecycle/intermediates/library_manifest/debug/AndroidManifest.xml:5:5-44
+MERGED from [:path_provider] /Users/shadhin/AndroidStudioProjects/sageiptv-flutter/build/path_provider/intermediates/library_manifest/debug/AndroidManifest.xml:5:5-44
+MERGED from [:path_provider] /Users/shadhin/AndroidStudioProjects/sageiptv-flutter/build/path_provider/intermediates/library_manifest/debug/AndroidManifest.xml:5:5-44
+MERGED from [:permission_handler] /Users/shadhin/AndroidStudioProjects/sageiptv-flutter/build/permission_handler/intermediates/library_manifest/debug/AndroidManifest.xml:5:5-44
+MERGED from [:permission_handler] /Users/shadhin/AndroidStudioProjects/sageiptv-flutter/build/permission_handler/intermediates/library_manifest/debug/AndroidManifest.xml:5:5-44
+MERGED from [:in_app_purchase] /Users/shadhin/AndroidStudioProjects/sageiptv-flutter/build/in_app_purchase/intermediates/library_manifest/debug/AndroidManifest.xml:5:5-44
+MERGED from [:in_app_purchase] /Users/shadhin/AndroidStudioProjects/sageiptv-flutter/build/in_app_purchase/intermediates/library_manifest/debug/AndroidManifest.xml:5:5-44
+MERGED from [:shared_preferences] /Users/shadhin/AndroidStudioProjects/sageiptv-flutter/build/shared_preferences/intermediates/library_manifest/debug/AndroidManifest.xml:5:5-44
+MERGED from [:shared_preferences] /Users/shadhin/AndroidStudioProjects/sageiptv-flutter/build/shared_preferences/intermediates/library_manifest/debug/AndroidManifest.xml:5:5-44
+MERGED from [:flutter_stetho] /Users/shadhin/AndroidStudioProjects/sageiptv-flutter/build/flutter_stetho/intermediates/library_manifest/debug/AndroidManifest.xml:5:5-44
+MERGED from [:flutter_stetho] /Users/shadhin/AndroidStudioProjects/sageiptv-flutter/build/flutter_stetho/intermediates/library_manifest/debug/AndroidManifest.xml:5:5-44
+MERGED from [:admob_flutter] /Users/shadhin/AndroidStudioProjects/sageiptv-flutter/build/admob_flutter/intermediates/library_manifest/debug/AndroidManifest.xml:5:5-44
+MERGED from [:admob_flutter] /Users/shadhin/AndroidStudioProjects/sageiptv-flutter/build/admob_flutter/intermediates/library_manifest/debug/AndroidManifest.xml:5:5-44
+MERGED from [androidx.multidex:multidex:2.0.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/92e3b243ecb0f0770afa98d86b3df319/multidex-2.0.0/AndroidManifest.xml:20:5-43
+MERGED from [androidx.multidex:multidex:2.0.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/92e3b243ecb0f0770afa98d86b3df319/multidex-2.0.0/AndroidManifest.xml:20:5-43
+MERGED from [androidx.appcompat:appcompat:1.2.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/12a7a42a8df2d1a3949272a54d449e35/appcompat-1.2.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.appcompat:appcompat:1.2.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/12a7a42a8df2d1a3949272a54d449e35/appcompat-1.2.0/AndroidManifest.xml:20:5-22:41
+MERGED from [org.videolan.android:libvlc-all:3.3.2] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/d9f0b086526b8fecd4d0343a0e159a6e/jetified-libvlc-all-3.3.2/AndroidManifest.xml:7:5-9:41
+MERGED from [org.videolan.android:libvlc-all:3.3.2] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/d9f0b086526b8fecd4d0343a0e159a6e/jetified-libvlc-all-3.3.2/AndroidManifest.xml:7:5-9:41
+MERGED from [androidx.legacy:legacy-support-v4:1.0.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/aa857fcef5067fac0eb60c78ba34c63d/legacy-support-v4-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.legacy:legacy-support-v4:1.0.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/aa857fcef5067fac0eb60c78ba34c63d/legacy-support-v4-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [com.google.firebase:firebase-ads:19.1.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/1e8b0c242a9d2138261c49b8ec864051/jetified-firebase-ads-19.1.0/AndroidManifest.xml:5:5-44
+MERGED from [com.google.firebase:firebase-ads:19.1.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/1e8b0c242a9d2138261c49b8ec864051/jetified-firebase-ads-19.1.0/AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-ads:19.1.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/5fe34e993348badbfc194a72653c5792/jetified-play-services-ads-19.1.0/AndroidManifest.xml:21:5-23:52
+MERGED from [com.google.android.gms:play-services-ads:19.1.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/5fe34e993348badbfc194a72653c5792/jetified-play-services-ads-19.1.0/AndroidManifest.xml:21:5-23:52
+MERGED from [com.google.android.gms:play-services-gass:19.1.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/a2e94088aba26a0572d930f9b485e85c/jetified-play-services-gass-19.1.0/AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-gass:19.1.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/a2e94088aba26a0572d930f9b485e85c/jetified-play-services-gass-19.1.0/AndroidManifest.xml:5:5-44
+MERGED from [com.google.firebase:firebase-analytics:17.2.2] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/222d53ee383b39adeaca1be442c1546d/jetified-firebase-analytics-17.2.2/AndroidManifest.xml:5:5-44
+MERGED from [com.google.firebase:firebase-analytics:17.2.2] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/222d53ee383b39adeaca1be442c1546d/jetified-firebase-analytics-17.2.2/AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-measurement:17.2.2] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/49d015c08dc2f3000b534f23f94686a0/jetified-play-services-measurement-17.2.2/AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-measurement:17.2.2] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/49d015c08dc2f3000b534f23f94686a0/jetified-play-services-measurement-17.2.2/AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-measurement-api:17.2.2] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/e875a344be71c2e63e05bb510d6104a1/jetified-play-services-measurement-api-17.2.2/AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-measurement-api:17.2.2] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/e875a344be71c2e63e05bb510d6104a1/jetified-play-services-measurement-api-17.2.2/AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-measurement-sdk:17.2.2] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/7d9ba62295c8fc63272c786235ffad04/jetified-play-services-measurement-sdk-17.2.2/AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-measurement-sdk:17.2.2] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/7d9ba62295c8fc63272c786235ffad04/jetified-play-services-measurement-sdk-17.2.2/AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-measurement-impl:17.2.2] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/cb21773f06d11953e237aa51c189e460/jetified-play-services-measurement-impl-17.2.2/AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-measurement-impl:17.2.2] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/cb21773f06d11953e237aa51c189e460/jetified-play-services-measurement-impl-17.2.2/AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-ads-identifier:17.0.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/2cae455ca42e352170d18c010b16c759/jetified-play-services-ads-identifier-17.0.0/AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-ads-identifier:17.0.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/2cae455ca42e352170d18c010b16c759/jetified-play-services-ads-identifier-17.0.0/AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-ads-lite:19.1.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/adf1fc818f707af66ff3d6c0302c10a1/jetified-play-services-ads-lite-19.1.0/AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-ads-lite:19.1.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/adf1fc818f707af66ff3d6c0302c10a1/jetified-play-services-ads-lite-19.1.0/AndroidManifest.xml:20:5-44
+MERGED from [com.google.firebase:firebase-iid:20.0.2] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/9a95ff36495c3a146044be6f07217743/jetified-firebase-iid-20.0.2/AndroidManifest.xml:20:5-44
+MERGED from [com.google.firebase:firebase-iid:20.0.2] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/9a95ff36495c3a146044be6f07217743/jetified-firebase-iid-20.0.2/AndroidManifest.xml:20:5-44
+MERGED from [com.google.firebase:firebase-common:19.3.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/b050c3b0bf777858b790ec5bef7df007/jetified-firebase-common-19.3.0/AndroidManifest.xml:20:5-22:41
+MERGED from [com.google.firebase:firebase-common:19.3.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/b050c3b0bf777858b790ec5bef7df007/jetified-firebase-common-19.3.0/AndroidManifest.xml:20:5-22:41
+MERGED from [com.google.firebase:firebase-iid-interop:17.0.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/09824f809905ca0aa7232b68ca1f8f9f/jetified-firebase-iid-interop-17.0.0/AndroidManifest.xml:5:5-44
+MERGED from [com.google.firebase:firebase-iid-interop:17.0.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/09824f809905ca0aa7232b68ca1f8f9f/jetified-firebase-iid-interop-17.0.0/AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-base:17.0.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/5eb8ef3cd4b612f277d438f3083d259f/jetified-play-services-base-17.0.0/AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-base:17.0.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/5eb8ef3cd4b612f277d438f3083d259f/jetified-play-services-base-17.0.0/AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-tasks:17.0.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/ef6cf3b626368a4592d32f6f8ff01d42/jetified-play-services-tasks-17.0.0/AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-tasks:17.0.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/ef6cf3b626368a4592d32f6f8ff01d42/jetified-play-services-tasks-17.0.0/AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-measurement-sdk-api:17.2.2] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/bcf3216761d53629c36ef6893ff30001/jetified-play-services-measurement-sdk-api-17.2.2/AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-measurement-sdk-api:17.2.2] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/bcf3216761d53629c36ef6893ff30001/jetified-play-services-measurement-sdk-api-17.2.2/AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-measurement-base:17.2.2] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/deefedd34da018ef7e3b374ce3cff54c/jetified-play-services-measurement-base-17.2.2/AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-measurement-base:17.2.2] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/deefedd34da018ef7e3b374ce3cff54c/jetified-play-services-measurement-base-17.2.2/AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-stats:17.0.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/3c176b34b19bdce411f074e066332d2c/jetified-play-services-stats-17.0.0/AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-stats:17.0.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/3c176b34b19bdce411f074e066332d2c/jetified-play-services-stats-17.0.0/AndroidManifest.xml:5:5-44
+MERGED from [com.google.firebase:firebase-measurement-connector:18.0.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/927189d81d730035a5505bdb81b944ec/jetified-firebase-measurement-connector-18.0.0/AndroidManifest.xml:20:5-44
+MERGED from [com.google.firebase:firebase-measurement-connector:18.0.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/927189d81d730035a5505bdb81b944ec/jetified-firebase-measurement-connector-18.0.0/AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-basement:17.0.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/98eba6d70b8a97de466c60e0c1ff4801/jetified-play-services-basement-17.0.0/AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-basement:17.0.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/98eba6d70b8a97de466c60e0c1ff4801/jetified-play-services-basement-17.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.fragment:fragment:1.1.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/ff38e10a9511bb9262b36410a294db95/fragment-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.fragment:fragment:1.1.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/ff38e10a9511bb9262b36410a294db95/fragment-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.appcompat:appcompat-resources:1.2.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/43bd053344dd91889caa765b4d03efcf/jetified-appcompat-resources-1.2.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.appcompat:appcompat-resources:1.2.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/43bd053344dd91889caa765b4d03efcf/jetified-appcompat-resources-1.2.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.browser:browser:1.0.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/8090ad7e8fedd4062e79d3334606b149/browser-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.browser:browser:1.0.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/8090ad7e8fedd4062e79d3334606b149/browser-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.legacy:legacy-support-core-ui:1.0.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/62b42771574550f7c60fb8090211772d/legacy-support-core-ui-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.legacy:legacy-support-core-ui:1.0.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/62b42771574550f7c60fb8090211772d/legacy-support-core-ui-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.drawerlayout:drawerlayout:1.0.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/1d758cb9ab12ad6092399d559f7f5aba/drawerlayout-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.drawerlayout:drawerlayout:1.0.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/1d758cb9ab12ad6092399d559f7f5aba/drawerlayout-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.media:media:1.0.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/762830d0d322c321ea30a997e5fb244d/media-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.media:media:1.0.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/762830d0d322c321ea30a997e5fb244d/media-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/6a9ba58fa3bc7f62d1378a3eb93d4017/legacy-support-core-utils-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/6a9ba58fa3bc7f62d1378a3eb93d4017/legacy-support-core-utils-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/6c8d19400b7f90767a40bf848d545c16/viewpager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/6c8d19400b7f90767a40bf848d545c16/viewpager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/8dbb9132b1fb53fd4fbb93eaf077875c/loader-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/8dbb9132b1fb53fd4fbb93eaf077875c/loader-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity:1.0.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/c3dea5666a6bf4ec85e7958faa8721cd/jetified-activity-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.activity:activity:1.0.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/c3dea5666a6bf4ec85e7958faa8721cd/jetified-activity-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/1e12a013c874f47e3318ff7cbcb96164/vectordrawable-animated-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/1e12a013c874f47e3318ff7cbcb96164/vectordrawable-animated-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/8536fa4b2f40145e5653a8084e46a57b/vectordrawable-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/8536fa4b2f40145e5653a8084e46a57b/vectordrawable-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.0.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/3b340202e6e96084fa364bee26a8acfe/coordinatorlayout-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.0.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/3b340202e6e96084fa364bee26a8acfe/coordinatorlayout-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.slidingpanelayout:slidingpanelayout:1.0.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/12ff3bf4931c6ee0e182bbcefc5a1cfe/slidingpanelayout-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.slidingpanelayout:slidingpanelayout:1.0.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/12ff3bf4931c6ee0e182bbcefc5a1cfe/slidingpanelayout-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.customview:customview:1.0.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/e43a985b08a652886ef802cf14a111c7/customview-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.customview:customview:1.0.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/e43a985b08a652886ef802cf14a111c7/customview-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.swiperefreshlayout:swiperefreshlayout:1.0.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/8092df27876235e212dfd26626ab1ebc/swiperefreshlayout-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.swiperefreshlayout:swiperefreshlayout:1.0.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/8092df27876235e212dfd26626ab1ebc/swiperefreshlayout-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.asynclayoutinflater:asynclayoutinflater:1.0.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/754722de293e99795dfef034937daf8d/asynclayoutinflater-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.asynclayoutinflater:asynclayoutinflater:1.0.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/754722de293e99795dfef034937daf8d/asynclayoutinflater-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core:1.3.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/cf7189267266c6acda2887767e1b5ccd/core-1.3.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.core:core:1.3.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/cf7189267266c6acda2887767e1b5ccd/core-1.3.0/AndroidManifest.xml:20:5-22:41
+MERGED from [com.facebook.stetho:stetho:1.5.1] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/ba830bc579258b1f976519398757af29/jetified-stetho-1.5.1/AndroidManifest.xml:7:5-9:41
+MERGED from [com.facebook.stetho:stetho:1.5.1] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/ba830bc579258b1f976519398757af29/jetified-stetho-1.5.1/AndroidManifest.xml:7:5-9:41
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.2.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/a6cdbfefa023edab71d0e17a210a04ea/lifecycle-runtime-2.2.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.2.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/a6cdbfefa023edab71d0e17a210a04ea/lifecycle-runtime-2.2.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.savedstate:savedstate:1.0.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/54b0365c12e9e963d0a6847a964a4644/jetified-savedstate-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.savedstate:savedstate:1.0.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/54b0365c12e9e963d0a6847a964a4644/jetified-savedstate-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.0.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/f814c49c4e6d427ba2071c2724ae0c93/lifecycle-livedata-2.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.0.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/f814c49c4e6d427ba2071c2724ae0c93/lifecycle-livedata-2.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.0.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/fdf32433e1a6a6a1a59c5f19e6604e1d/lifecycle-livedata-core-2.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.0.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/fdf32433e1a6a6a1a59c5f19e6604e1d/lifecycle-livedata-core-2.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/63375a8602e663a8c50b61d57bebad9d/cursoradapter-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/63375a8602e663a8c50b61d57bebad9d/cursoradapter-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.0.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/a8796c967b3c0d3b92f93a3b9f68bb69/core-runtime-2.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.0.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/a8796c967b3c0d3b92f93a3b9f68bb69/core-runtime-2.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/bc4f4858855e039c57c15500877bf525/versionedparcelable-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/bc4f4858855e039c57c15500877bf525/versionedparcelable-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.documentfile:documentfile:1.0.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/d3a0c526675defaec83a58f88616d673/documentfile-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.documentfile:documentfile:1.0.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/d3a0c526675defaec83a58f88616d673/documentfile-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/83186ecf5c8ddeae84db330840a1a96d/localbroadcastmanager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/83186ecf5c8ddeae84db330840a1a96d/localbroadcastmanager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.print:print:1.0.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/86c784bf68d2d55319264b405834eb0f/print-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.print:print:1.0.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/86c784bf68d2d55319264b405834eb0f/print-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/1b095822d1b8a91797ad223c378ae9e6/interpolator-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/1b095822d1b8a91797ad223c378ae9e6/interpolator-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.1.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/5c0c439dd771074d966cf4cb84a1b1ef/lifecycle-viewmodel-2.1.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.1.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/5c0c439dd771074d966cf4cb84a1b1ef/lifecycle-viewmodel-2.1.0/AndroidManifest.xml:20:5-44
+MERGED from [com.google.firebase:firebase-components:16.0.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/de13af572785601881b3c5c663904858/jetified-firebase-components-16.0.0/AndroidManifest.xml:19:5-21:41
+MERGED from [com.google.firebase:firebase-components:16.0.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/de13af572785601881b3c5c663904858/jetified-firebase-components-16.0.0/AndroidManifest.xml:19:5-21:41
+MERGED from [com.android.billingclient:billing:3.0.2] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/894dd4bce4de1da480e5cfdf345162b2/jetified-billing-3.0.2/AndroidManifest.xml:6:5-8:41
+MERGED from [com.android.billingclient:billing:3.0.2] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/894dd4bce4de1da480e5cfdf345162b2/jetified-billing-3.0.2/AndroidManifest.xml:6:5-8:41
+MERGED from [com.google.android.gms:play-services-ads-base:19.1.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/48c90913d70ad6b7539291b2deda23f7/jetified-play-services-ads-base-19.1.0/AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-ads-base:19.1.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/48c90913d70ad6b7539291b2deda23f7/jetified-play-services-ads-base-19.1.0/AndroidManifest.xml:5:5-44
+INJECTED from /Users/shadhin/AndroidStudioProjects/sageiptv-flutter/android/app/src/debug/AndroidManifest.xml
+INJECTED from /Users/shadhin/AndroidStudioProjects/sageiptv-flutter/android/app/src/debug/AndroidManifest.xml
+	tools:overrideLibrary
+		ADDED from [com.google.android.gms:play-services-ads:19.1.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/5fe34e993348badbfc194a72653c5792/jetified-play-services-ads-19.1.0/AndroidManifest.xml:23:9-49
+	android:targetSdkVersion
+		INJECTED from /Users/shadhin/AndroidStudioProjects/sageiptv-flutter/android/app/src/main/AndroidManifest.xml
+		INJECTED from /Users/shadhin/AndroidStudioProjects/sageiptv-flutter/android/app/src/debug/AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from /Users/shadhin/AndroidStudioProjects/sageiptv-flutter/android/app/src/main/AndroidManifest.xml
+		INJECTED from /Users/shadhin/AndroidStudioProjects/sageiptv-flutter/android/app/src/debug/AndroidManifest.xml
+queries
+ADDED from [:file_picker] /Users/shadhin/AndroidStudioProjects/sageiptv-flutter/build/file_picker/intermediates/library_manifest/debug/AndroidManifest.xml:9:5-15:15
+intent
+ADDED from [:file_picker] /Users/shadhin/AndroidStudioProjects/sageiptv-flutter/build/file_picker/intermediates/library_manifest/debug/AndroidManifest.xml:10:9-14:18
+action#android.intent.action.GET_CONTENT
+ADDED from [:file_picker] /Users/shadhin/AndroidStudioProjects/sageiptv-flutter/build/file_picker/intermediates/library_manifest/debug/AndroidManifest.xml:11:13-72
+	android:name
+		ADDED from [:file_picker] /Users/shadhin/AndroidStudioProjects/sageiptv-flutter/build/file_picker/intermediates/library_manifest/debug/AndroidManifest.xml:11:21-69
+data
+ADDED from [:file_picker] /Users/shadhin/AndroidStudioProjects/sageiptv-flutter/build/file_picker/intermediates/library_manifest/debug/AndroidManifest.xml:13:13-44
+	android:mimeType
+		ADDED from [:file_picker] /Users/shadhin/AndroidStudioProjects/sageiptv-flutter/build/file_picker/intermediates/library_manifest/debug/AndroidManifest.xml:13:19-41
+uses-permission#android.permission.ACCESS_NETWORK_STATE
+ADDED from [com.google.android.gms:play-services-measurement:17.2.2] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/49d015c08dc2f3000b534f23f94686a0/jetified-play-services-measurement-17.2.2/AndroidManifest.xml:24:5-79
+MERGED from [com.google.android.gms:play-services-measurement-api:17.2.2] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/e875a344be71c2e63e05bb510d6104a1/jetified-play-services-measurement-api-17.2.2/AndroidManifest.xml:23:5-79
+MERGED from [com.google.android.gms:play-services-measurement-api:17.2.2] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/e875a344be71c2e63e05bb510d6104a1/jetified-play-services-measurement-api-17.2.2/AndroidManifest.xml:23:5-79
+MERGED from [com.google.android.gms:play-services-measurement-impl:17.2.2] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/cb21773f06d11953e237aa51c189e460/jetified-play-services-measurement-impl-17.2.2/AndroidManifest.xml:24:5-79
+MERGED from [com.google.android.gms:play-services-measurement-impl:17.2.2] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/cb21773f06d11953e237aa51c189e460/jetified-play-services-measurement-impl-17.2.2/AndroidManifest.xml:24:5-79
+MERGED from [com.google.android.gms:play-services-ads-lite:19.1.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/adf1fc818f707af66ff3d6c0302c10a1/jetified-play-services-ads-lite-19.1.0/AndroidManifest.xml:24:5-79
+MERGED from [com.google.android.gms:play-services-ads-lite:19.1.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/adf1fc818f707af66ff3d6c0302c10a1/jetified-play-services-ads-lite-19.1.0/AndroidManifest.xml:24:5-79
+MERGED from [com.google.firebase:firebase-iid:20.0.2] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/9a95ff36495c3a146044be6f07217743/jetified-firebase-iid-20.0.2/AndroidManifest.xml:22:5-79
+MERGED from [com.google.firebase:firebase-iid:20.0.2] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/9a95ff36495c3a146044be6f07217743/jetified-firebase-iid-20.0.2/AndroidManifest.xml:22:5-79
+MERGED from [com.google.android.gms:play-services-measurement-sdk-api:17.2.2] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/bcf3216761d53629c36ef6893ff30001/jetified-play-services-measurement-sdk-api-17.2.2/AndroidManifest.xml:24:5-79
+MERGED from [com.google.android.gms:play-services-measurement-sdk-api:17.2.2] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/bcf3216761d53629c36ef6893ff30001/jetified-play-services-measurement-sdk-api-17.2.2/AndroidManifest.xml:24:5-79
+	android:name
+		ADDED from [com.google.android.gms:play-services-measurement:17.2.2] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/49d015c08dc2f3000b534f23f94686a0/jetified-play-services-measurement-17.2.2/AndroidManifest.xml:24:22-76
+uses-permission#android.permission.WAKE_LOCK
+ADDED from [com.google.android.gms:play-services-measurement:17.2.2] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/49d015c08dc2f3000b534f23f94686a0/jetified-play-services-measurement-17.2.2/AndroidManifest.xml:25:5-68
+MERGED from [com.google.android.gms:play-services-measurement-api:17.2.2] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/e875a344be71c2e63e05bb510d6104a1/jetified-play-services-measurement-api-17.2.2/AndroidManifest.xml:24:5-68
+MERGED from [com.google.android.gms:play-services-measurement-api:17.2.2] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/e875a344be71c2e63e05bb510d6104a1/jetified-play-services-measurement-api-17.2.2/AndroidManifest.xml:24:5-68
+MERGED from [com.google.android.gms:play-services-measurement-impl:17.2.2] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/cb21773f06d11953e237aa51c189e460/jetified-play-services-measurement-impl-17.2.2/AndroidManifest.xml:25:5-68
+MERGED from [com.google.android.gms:play-services-measurement-impl:17.2.2] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/cb21773f06d11953e237aa51c189e460/jetified-play-services-measurement-impl-17.2.2/AndroidManifest.xml:25:5-68
+MERGED from [com.google.firebase:firebase-iid:20.0.2] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/9a95ff36495c3a146044be6f07217743/jetified-firebase-iid-20.0.2/AndroidManifest.xml:24:5-68
+MERGED from [com.google.firebase:firebase-iid:20.0.2] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/9a95ff36495c3a146044be6f07217743/jetified-firebase-iid-20.0.2/AndroidManifest.xml:24:5-68
+MERGED from [com.google.android.gms:play-services-measurement-sdk-api:17.2.2] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/bcf3216761d53629c36ef6893ff30001/jetified-play-services-measurement-sdk-api-17.2.2/AndroidManifest.xml:25:5-68
+MERGED from [com.google.android.gms:play-services-measurement-sdk-api:17.2.2] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/bcf3216761d53629c36ef6893ff30001/jetified-play-services-measurement-sdk-api-17.2.2/AndroidManifest.xml:25:5-68
+	android:name
+		ADDED from [com.google.android.gms:play-services-measurement:17.2.2] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/49d015c08dc2f3000b534f23f94686a0/jetified-play-services-measurement-17.2.2/AndroidManifest.xml:25:22-65
+uses-permission#com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE
+ADDED from [com.google.android.gms:play-services-measurement:17.2.2] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/49d015c08dc2f3000b534f23f94686a0/jetified-play-services-measurement-17.2.2/AndroidManifest.xml:26:5-110
+MERGED from [com.google.android.gms:play-services-measurement-impl:17.2.2] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/cb21773f06d11953e237aa51c189e460/jetified-play-services-measurement-impl-17.2.2/AndroidManifest.xml:26:5-110
+MERGED from [com.google.android.gms:play-services-measurement-impl:17.2.2] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/cb21773f06d11953e237aa51c189e460/jetified-play-services-measurement-impl-17.2.2/AndroidManifest.xml:26:5-110
+	android:name
+		ADDED from [com.google.android.gms:play-services-measurement:17.2.2] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/49d015c08dc2f3000b534f23f94686a0/jetified-play-services-measurement-17.2.2/AndroidManifest.xml:26:22-107
+receiver#com.google.android.gms.measurement.AppMeasurementReceiver
+ADDED from [com.google.android.gms:play-services-measurement:17.2.2] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/49d015c08dc2f3000b534f23f94686a0/jetified-play-services-measurement-17.2.2/AndroidManifest.xml:29:9-33:20
+	android:enabled
+		ADDED from [com.google.android.gms:play-services-measurement:17.2.2] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/49d015c08dc2f3000b534f23f94686a0/jetified-play-services-measurement-17.2.2/AndroidManifest.xml:31:13-35
+	android:exported
+		ADDED from [com.google.android.gms:play-services-measurement:17.2.2] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/49d015c08dc2f3000b534f23f94686a0/jetified-play-services-measurement-17.2.2/AndroidManifest.xml:32:13-37
+	android:name
+		ADDED from [com.google.android.gms:play-services-measurement:17.2.2] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/49d015c08dc2f3000b534f23f94686a0/jetified-play-services-measurement-17.2.2/AndroidManifest.xml:30:13-85
+receiver#com.google.android.gms.measurement.AppMeasurementInstallReferrerReceiver
+ADDED from [com.google.android.gms:play-services-measurement:17.2.2] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/49d015c08dc2f3000b534f23f94686a0/jetified-play-services-measurement-17.2.2/AndroidManifest.xml:34:9-42:20
+MERGED from [com.google.android.gms:play-services-measurement-impl:17.2.2] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/cb21773f06d11953e237aa51c189e460/jetified-play-services-measurement-impl-17.2.2/AndroidManifest.xml:29:9-37:20
+MERGED from [com.google.android.gms:play-services-measurement-impl:17.2.2] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/cb21773f06d11953e237aa51c189e460/jetified-play-services-measurement-impl-17.2.2/AndroidManifest.xml:29:9-37:20
+	android:enabled
+		ADDED from [com.google.android.gms:play-services-measurement:17.2.2] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/49d015c08dc2f3000b534f23f94686a0/jetified-play-services-measurement-17.2.2/AndroidManifest.xml:36:13-35
+	android:exported
+		ADDED from [com.google.android.gms:play-services-measurement:17.2.2] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/49d015c08dc2f3000b534f23f94686a0/jetified-play-services-measurement-17.2.2/AndroidManifest.xml:37:13-36
+	android:permission
+		ADDED from [com.google.android.gms:play-services-measurement:17.2.2] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/49d015c08dc2f3000b534f23f94686a0/jetified-play-services-measurement-17.2.2/AndroidManifest.xml:38:13-69
+	android:name
+		ADDED from [com.google.android.gms:play-services-measurement:17.2.2] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/49d015c08dc2f3000b534f23f94686a0/jetified-play-services-measurement-17.2.2/AndroidManifest.xml:35:13-100
+intent-filter#action:name:com.android.vending.INSTALL_REFERRER
+ADDED from [com.google.android.gms:play-services-measurement:17.2.2] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/49d015c08dc2f3000b534f23f94686a0/jetified-play-services-measurement-17.2.2/AndroidManifest.xml:39:13-41:29
+action#com.android.vending.INSTALL_REFERRER
+ADDED from [com.google.android.gms:play-services-measurement:17.2.2] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/49d015c08dc2f3000b534f23f94686a0/jetified-play-services-measurement-17.2.2/AndroidManifest.xml:40:17-79
+	android:name
+		ADDED from [com.google.android.gms:play-services-measurement:17.2.2] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/49d015c08dc2f3000b534f23f94686a0/jetified-play-services-measurement-17.2.2/AndroidManifest.xml:40:25-76
+service#com.google.android.gms.measurement.AppMeasurementService
+ADDED from [com.google.android.gms:play-services-measurement:17.2.2] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/49d015c08dc2f3000b534f23f94686a0/jetified-play-services-measurement-17.2.2/AndroidManifest.xml:44:9-47:40
+	android:enabled
+		ADDED from [com.google.android.gms:play-services-measurement:17.2.2] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/49d015c08dc2f3000b534f23f94686a0/jetified-play-services-measurement-17.2.2/AndroidManifest.xml:46:13-35
+	android:exported
+		ADDED from [com.google.android.gms:play-services-measurement:17.2.2] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/49d015c08dc2f3000b534f23f94686a0/jetified-play-services-measurement-17.2.2/AndroidManifest.xml:47:13-37
+	android:name
+		ADDED from [com.google.android.gms:play-services-measurement:17.2.2] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/49d015c08dc2f3000b534f23f94686a0/jetified-play-services-measurement-17.2.2/AndroidManifest.xml:45:13-84
+service#com.google.android.gms.measurement.AppMeasurementJobService
+ADDED from [com.google.android.gms:play-services-measurement:17.2.2] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/49d015c08dc2f3000b534f23f94686a0/jetified-play-services-measurement-17.2.2/AndroidManifest.xml:48:9-52:72
+	android:enabled
+		ADDED from [com.google.android.gms:play-services-measurement:17.2.2] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/49d015c08dc2f3000b534f23f94686a0/jetified-play-services-measurement-17.2.2/AndroidManifest.xml:50:13-35
+	android:exported
+		ADDED from [com.google.android.gms:play-services-measurement:17.2.2] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/49d015c08dc2f3000b534f23f94686a0/jetified-play-services-measurement-17.2.2/AndroidManifest.xml:51:13-37
+	android:permission
+		ADDED from [com.google.android.gms:play-services-measurement:17.2.2] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/49d015c08dc2f3000b534f23f94686a0/jetified-play-services-measurement-17.2.2/AndroidManifest.xml:52:13-69
+	android:name
+		ADDED from [com.google.android.gms:play-services-measurement:17.2.2] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/49d015c08dc2f3000b534f23f94686a0/jetified-play-services-measurement-17.2.2/AndroidManifest.xml:49:13-87
+service#com.google.firebase.components.ComponentDiscoveryService
+ADDED from [com.google.android.gms:play-services-measurement-api:17.2.2] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/e875a344be71c2e63e05bb510d6104a1/jetified-play-services-measurement-api-17.2.2/AndroidManifest.xml:27:9-33:19
+MERGED from [com.google.firebase:firebase-iid:20.0.2] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/9a95ff36495c3a146044be6f07217743/jetified-firebase-iid-20.0.2/AndroidManifest.xml:29:9-35:19
+MERGED from [com.google.firebase:firebase-iid:20.0.2] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/9a95ff36495c3a146044be6f07217743/jetified-firebase-iid-20.0.2/AndroidManifest.xml:29:9-35:19
+MERGED from [com.google.firebase:firebase-common:19.3.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/b050c3b0bf777858b790ec5bef7df007/jetified-firebase-common-19.3.0/AndroidManifest.xml:32:9-36:35
+MERGED from [com.google.firebase:firebase-common:19.3.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/b050c3b0bf777858b790ec5bef7df007/jetified-firebase-common-19.3.0/AndroidManifest.xml:32:9-36:35
+	android:exported
+		ADDED from [com.google.android.gms:play-services-measurement-api:17.2.2] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/e875a344be71c2e63e05bb510d6104a1/jetified-play-services-measurement-api-17.2.2/AndroidManifest.xml:29:13-37
+	tools:targetApi
+		ADDED from [com.google.firebase:firebase-common:19.3.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/b050c3b0bf777858b790ec5bef7df007/jetified-firebase-common-19.3.0/AndroidManifest.xml:36:13-32
+	android:directBootAware
+		ADDED from [com.google.firebase:firebase-common:19.3.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/b050c3b0bf777858b790ec5bef7df007/jetified-firebase-common-19.3.0/AndroidManifest.xml:34:13-43
+	android:name
+		ADDED from [com.google.android.gms:play-services-measurement-api:17.2.2] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/e875a344be71c2e63e05bb510d6104a1/jetified-play-services-measurement-api-17.2.2/AndroidManifest.xml:28:13-84
+meta-data#com.google.firebase.components:com.google.firebase.analytics.connector.internal.AnalyticsConnectorRegistrar
+ADDED from [com.google.android.gms:play-services-measurement-api:17.2.2] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/e875a344be71c2e63e05bb510d6104a1/jetified-play-services-measurement-api-17.2.2/AndroidManifest.xml:30:13-32:85
+	android:value
+		ADDED from [com.google.android.gms:play-services-measurement-api:17.2.2] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/e875a344be71c2e63e05bb510d6104a1/jetified-play-services-measurement-api-17.2.2/AndroidManifest.xml:32:17-82
+	android:name
+		ADDED from [com.google.android.gms:play-services-measurement-api:17.2.2] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/e875a344be71c2e63e05bb510d6104a1/jetified-play-services-measurement-api-17.2.2/AndroidManifest.xml:31:17-139
+activity#com.google.android.gms.ads.AdActivity
+ADDED from [com.google.android.gms:play-services-ads-lite:19.1.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/adf1fc818f707af66ff3d6c0302c10a1/jetified-play-services-ads-lite-19.1.0/AndroidManifest.xml:29:9-33:64
+	android:exported
+		ADDED from [com.google.android.gms:play-services-ads-lite:19.1.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/adf1fc818f707af66ff3d6c0302c10a1/jetified-play-services-ads-lite-19.1.0/AndroidManifest.xml:32:13-37
+	android:configChanges
+		ADDED from [com.google.android.gms:play-services-ads-lite:19.1.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/adf1fc818f707af66ff3d6c0302c10a1/jetified-play-services-ads-lite-19.1.0/AndroidManifest.xml:31:13-122
+	android:theme
+		ADDED from [com.google.android.gms:play-services-ads-lite:19.1.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/adf1fc818f707af66ff3d6c0302c10a1/jetified-play-services-ads-lite-19.1.0/AndroidManifest.xml:33:13-61
+	android:name
+		ADDED from [com.google.android.gms:play-services-ads-lite:19.1.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/adf1fc818f707af66ff3d6c0302c10a1/jetified-play-services-ads-lite-19.1.0/AndroidManifest.xml:30:13-65
+provider#com.google.android.gms.ads.MobileAdsInitProvider
+ADDED from [com.google.android.gms:play-services-ads-lite:19.1.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/adf1fc818f707af66ff3d6c0302c10a1/jetified-play-services-ads-lite-19.1.0/AndroidManifest.xml:35:9-39:39
+	android:authorities
+		ADDED from [com.google.android.gms:play-services-ads-lite:19.1.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/adf1fc818f707af66ff3d6c0302c10a1/jetified-play-services-ads-lite-19.1.0/AndroidManifest.xml:37:13-73
+	android:exported
+		ADDED from [com.google.android.gms:play-services-ads-lite:19.1.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/adf1fc818f707af66ff3d6c0302c10a1/jetified-play-services-ads-lite-19.1.0/AndroidManifest.xml:38:13-37
+	android:initOrder
+		ADDED from [com.google.android.gms:play-services-ads-lite:19.1.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/adf1fc818f707af66ff3d6c0302c10a1/jetified-play-services-ads-lite-19.1.0/AndroidManifest.xml:39:13-36
+	android:name
+		ADDED from [com.google.android.gms:play-services-ads-lite:19.1.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/adf1fc818f707af66ff3d6c0302c10a1/jetified-play-services-ads-lite-19.1.0/AndroidManifest.xml:36:13-76
+uses-permission#com.google.android.c2dm.permission.RECEIVE
+ADDED from [com.google.firebase:firebase-iid:20.0.2] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/9a95ff36495c3a146044be6f07217743/jetified-firebase-iid-20.0.2/AndroidManifest.xml:26:5-82
+	android:name
+		ADDED from [com.google.firebase:firebase-iid:20.0.2] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/9a95ff36495c3a146044be6f07217743/jetified-firebase-iid-20.0.2/AndroidManifest.xml:26:22-79
+meta-data#com.google.firebase.components:com.google.firebase.iid.Registrar
+ADDED from [com.google.firebase:firebase-iid:20.0.2] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/9a95ff36495c3a146044be6f07217743/jetified-firebase-iid-20.0.2/AndroidManifest.xml:32:13-34:85
+	android:value
+		ADDED from [com.google.firebase:firebase-iid:20.0.2] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/9a95ff36495c3a146044be6f07217743/jetified-firebase-iid-20.0.2/AndroidManifest.xml:34:17-82
+	android:name
+		ADDED from [com.google.firebase:firebase-iid:20.0.2] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/9a95ff36495c3a146044be6f07217743/jetified-firebase-iid-20.0.2/AndroidManifest.xml:33:17-96
+receiver#com.google.firebase.iid.FirebaseInstanceIdReceiver
+ADDED from [com.google.firebase:firebase-iid:20.0.2] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/9a95ff36495c3a146044be6f07217743/jetified-firebase-iid-20.0.2/AndroidManifest.xml:37:9-44:20
+	android:exported
+		ADDED from [com.google.firebase:firebase-iid:20.0.2] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/9a95ff36495c3a146044be6f07217743/jetified-firebase-iid-20.0.2/AndroidManifest.xml:39:13-36
+	android:permission
+		ADDED from [com.google.firebase:firebase-iid:20.0.2] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/9a95ff36495c3a146044be6f07217743/jetified-firebase-iid-20.0.2/AndroidManifest.xml:40:13-73
+	android:name
+		ADDED from [com.google.firebase:firebase-iid:20.0.2] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/9a95ff36495c3a146044be6f07217743/jetified-firebase-iid-20.0.2/AndroidManifest.xml:38:13-78
+intent-filter#action:name:com.google.android.c2dm.intent.RECEIVE
+ADDED from [com.google.firebase:firebase-iid:20.0.2] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/9a95ff36495c3a146044be6f07217743/jetified-firebase-iid-20.0.2/AndroidManifest.xml:41:13-43:29
+action#com.google.android.c2dm.intent.RECEIVE
+ADDED from [com.google.firebase:firebase-iid:20.0.2] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/9a95ff36495c3a146044be6f07217743/jetified-firebase-iid-20.0.2/AndroidManifest.xml:42:17-81
+	android:name
+		ADDED from [com.google.firebase:firebase-iid:20.0.2] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/9a95ff36495c3a146044be6f07217743/jetified-firebase-iid-20.0.2/AndroidManifest.xml:42:25-78
+provider#com.google.firebase.provider.FirebaseInitProvider
+ADDED from [com.google.firebase:firebase-common:19.3.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/b050c3b0bf777858b790ec5bef7df007/jetified-firebase-common-19.3.0/AndroidManifest.xml:26:9-30:39
+	android:authorities
+		ADDED from [com.google.firebase:firebase-common:19.3.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/b050c3b0bf777858b790ec5bef7df007/jetified-firebase-common-19.3.0/AndroidManifest.xml:28:13-72
+	android:exported
+		ADDED from [com.google.firebase:firebase-common:19.3.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/b050c3b0bf777858b790ec5bef7df007/jetified-firebase-common-19.3.0/AndroidManifest.xml:29:13-37
+	android:initOrder
+		ADDED from [com.google.firebase:firebase-common:19.3.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/b050c3b0bf777858b790ec5bef7df007/jetified-firebase-common-19.3.0/AndroidManifest.xml:30:13-36
+	android:name
+		ADDED from [com.google.firebase:firebase-common:19.3.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/b050c3b0bf777858b790ec5bef7df007/jetified-firebase-common-19.3.0/AndroidManifest.xml:27:13-77
+activity#com.google.android.gms.common.api.GoogleApiActivity
+ADDED from [com.google.android.gms:play-services-base:17.0.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/5eb8ef3cd4b612f277d438f3083d259f/jetified-play-services-base-17.0.0/AndroidManifest.xml:23:9-26:75
+	android:exported
+		ADDED from [com.google.android.gms:play-services-base:17.0.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/5eb8ef3cd4b612f277d438f3083d259f/jetified-play-services-base-17.0.0/AndroidManifest.xml:25:13-37
+	android:theme
+		ADDED from [com.google.android.gms:play-services-base:17.0.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/5eb8ef3cd4b612f277d438f3083d259f/jetified-play-services-base-17.0.0/AndroidManifest.xml:26:13-72
+	android:name
+		ADDED from [com.google.android.gms:play-services-base:17.0.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/5eb8ef3cd4b612f277d438f3083d259f/jetified-play-services-base-17.0.0/AndroidManifest.xml:24:13-79
+meta-data#com.google.android.gms.version
+ADDED from [com.google.android.gms:play-services-basement:17.0.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/98eba6d70b8a97de466c60e0c1ff4801/jetified-play-services-basement-17.0.0/AndroidManifest.xml:23:9-25:69
+	android:value
+		ADDED from [com.google.android.gms:play-services-basement:17.0.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/98eba6d70b8a97de466c60e0c1ff4801/jetified-play-services-basement-17.0.0/AndroidManifest.xml:25:13-66
+	android:name
+		ADDED from [com.google.android.gms:play-services-basement:17.0.0] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/98eba6d70b8a97de466c60e0c1ff4801/jetified-play-services-basement-17.0.0/AndroidManifest.xml:24:13-58
+uses-permission#com.android.vending.BILLING
+ADDED from [com.android.billingclient:billing:3.0.2] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/894dd4bce4de1da480e5cfdf345162b2/jetified-billing-3.0.2/AndroidManifest.xml:10:5-67
+	android:name
+		ADDED from [com.android.billingclient:billing:3.0.2] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/894dd4bce4de1da480e5cfdf345162b2/jetified-billing-3.0.2/AndroidManifest.xml:10:22-64
+meta-data#com.google.android.play.billingclient.version
+ADDED from [com.android.billingclient:billing:3.0.2] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/894dd4bce4de1da480e5cfdf345162b2/jetified-billing-3.0.2/AndroidManifest.xml:13:9-15:37
+	android:value
+		ADDED from [com.android.billingclient:billing:3.0.2] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/894dd4bce4de1da480e5cfdf345162b2/jetified-billing-3.0.2/AndroidManifest.xml:15:13-34
+	android:name
+		ADDED from [com.android.billingclient:billing:3.0.2] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/894dd4bce4de1da480e5cfdf345162b2/jetified-billing-3.0.2/AndroidManifest.xml:14:13-73
+activity#com.android.billingclient.api.ProxyBillingActivity
+ADDED from [com.android.billingclient:billing:3.0.2] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/894dd4bce4de1da480e5cfdf345162b2/jetified-billing-3.0.2/AndroidManifest.xml:17:9-21:75
+	android:exported
+		ADDED from [com.android.billingclient:billing:3.0.2] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/894dd4bce4de1da480e5cfdf345162b2/jetified-billing-3.0.2/AndroidManifest.xml:20:13-37
+	android:configChanges
+		ADDED from [com.android.billingclient:billing:3.0.2] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/894dd4bce4de1da480e5cfdf345162b2/jetified-billing-3.0.2/AndroidManifest.xml:19:13-96
+	android:theme
+		ADDED from [com.android.billingclient:billing:3.0.2] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/894dd4bce4de1da480e5cfdf345162b2/jetified-billing-3.0.2/AndroidManifest.xml:21:13-72
+	android:name
+		ADDED from [com.android.billingclient:billing:3.0.2] /Users/shadhin/.gradle/caches/transforms-2/files-2.1/894dd4bce4de1da480e5cfdf345162b2/jetified-billing-3.0.2/AndroidManifest.xml:18:13-78

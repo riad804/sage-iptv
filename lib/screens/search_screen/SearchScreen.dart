@@ -1,16 +1,12 @@
 import 'dart:async';
 
 import 'package:flutter/material.dart';
-import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:mobile/api_bloc/get_channels_bloc.dart';
 import 'package:mobile/models/channels/channel_response.dart';
-import 'package:mobile/screens/auth_screen/LoginScreen.dart';
 import 'package:mobile/screens/home_screen/widgets/channel_list.dart';
 import 'package:mobile/theme/Colors.dart' as Style;
 import 'package:mobile/utilities/constants.dart';
 import 'package:shared_preferences/shared_preferences.dart';
-
-import 'bloc/search_bloc.dart';
 
 class SearchScreen extends StatefulWidget {
   @override
@@ -20,16 +16,24 @@ class SearchScreen extends StatefulWidget {
 class _SearchScreenState extends State<SearchScreen> {
   Future<SharedPreferences> prefs = SharedPreferences.getInstance();
   final searchFieldController = TextEditingController();
+  String token = "";
 
   @override
   void initState() {
-    // TODO: implement initState
     super.initState();
+    prefs.then((value) {
+      token = value.getString(Constants.USER_TOKEN);
+      channelsBloc.drainStream();
+      if (token == null) {
+        channelsBloc..getChannelsBySearch(token, "");
+      }
+    }).catchError((onError) {
+      Constants.showToast(context, "You need to login to perform this action.");
+    });
   }
 
   @override
   void dispose() {
-    // TODO: implement dispose
     channelsBloc..drainStream();
     searchFieldController.dispose();
     super.dispose();
@@ -69,16 +73,8 @@ class _SearchScreenState extends State<SearchScreen> {
               hintStyle: TextStyle(color: Style.Colors.secondaryColor),
             ),
             onChanged: (text) {
-              prefs.then((value) {
-                String token = value.getString(Constants.USER_TOKEN);
-                // BlocProvider.of<SearchBloc>(blocContext)
-                //     .add(QueryEvent(token, text));
-                channelsBloc.drainStream();
-                channelsBloc..getChannelsBySearch(token, text);
-                print(text);
-              }).catchError((onError) {
-                Constants.showToast(context, "You need to login to perform this action.");
-              });
+              channelsBloc.drainStream();
+              channelsBloc..getChannelsBySearch(token, text);
             },
           ),
         ),
@@ -102,7 +98,9 @@ class _SearchScreenState extends State<SearchScreen> {
   }
 
   Widget _buildChannelsWidget(ChannelResponse data) {
-    if (data.channels != null && data.channels.items != null && data.channels.items.length > 0) {
+    if (data.channels != null &&
+        data.channels.items != null &&
+        data.channels.items.length > 0) {
       return ChannelList(
         channels: data,
       );

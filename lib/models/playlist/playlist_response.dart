@@ -14,15 +14,15 @@ class PlayListResponse {
 }
 
 class PlayList {
-  List<Lists> lists;
+  List<PlayListModel> lists;
 
   PlayList({this.lists});
 
   PlayList.fromJson(Map<String, dynamic> json) {
     if (json['lists'] != null) {
-      lists = <Lists>[];
+      lists = <PlayListModel>[];
       json['lists'].forEach((v) {
-        lists.add(new Lists.fromJson(v));
+        lists.add(new PlayListModel.fromJson(v));
       });
     }
   }
@@ -36,14 +36,14 @@ class PlayList {
   }
 }
 
-class Lists {
+class PlayListModel {
   String listId;
   String listName;
   String listUrl;
 
-  Lists({this.listId, this.listName, this.listUrl});
+  PlayListModel({this.listId, this.listName, this.listUrl});
 
-  Lists.fromJson(Map<String, dynamic> json) {
+  PlayListModel.fromJson(Map<String, dynamic> json) {
     listId = json['list_id'];
     listName = json['list_name'];
     listUrl = json['list_url'];

@@ -5,11 +5,15 @@ import 'package:rxdart/rxdart.dart';
 
 class CategoriesBloc {
   final Repositories _repositories = Repositories();
+
   final BehaviorSubject<CategoryResponse> _subject =
       BehaviorSubject<CategoryResponse>();
 
   getCategories(String token) async {
-    CategoryResponse response = await _repositories.getCategories(token);
+    CategoryResponse response;
+
+    response = await _repositories.getCategories(token);
+
     _subject.sink.add(response);
   }
 

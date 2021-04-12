@@ -1,11 +1,11 @@
-
 import 'activity.dart';
 
 class ActivityResponse {
   final Activity activity;
   final String error;
+  bool isGuestUser = false;
 
-  ActivityResponse(this.activity, this.error);
+  ActivityResponse(this.activity, this.error, {this.isGuestUser = false});
 
   ActivityResponse.fromJson(Map<String, dynamic> json)
       : activity = new Activity.fromJson(json),

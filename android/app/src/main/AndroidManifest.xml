@@ -12,9 +12,11 @@
 
     <application
         android:label="SageIPTV"
-        android:name=".BaseApp"
+        android:hardwareAccelerated="true"
+        android:name="io.flutter.app.FlutterApplication"
         android:icon="@mipmap/ic_launcher"
         android:usesCleartextTraffic="true"
+        android:largeHeap="true"
         android:requestLegacyExternalStorage="true"
         android:networkSecurityConfig="@xml/security_config">
         <uses-library

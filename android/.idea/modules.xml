@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/android.iml" filepath="$PROJECT_DIR$/.idea/modules/android.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/-2102952811/android.admob_flutter.iml" filepath="$PROJECT_DIR$/.idea/modules/-2102952811/android.admob_flutter.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/app/android.app.iml" filepath="$PROJECT_DIR$/.idea/modules/app/android.app.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/1028980910/android.file_picker.iml" filepath="$PROJECT_DIR$/.idea/modules/1028980910/android.file_picker.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/1573287849/android.flutter_plugin_android_lifecycle.iml" filepath="$PROJECT_DIR$/.idea/modules/1573287849/android.flutter_plugin_android_lifecycle.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/-1869024185/android.flutter_stetho.iml" filepath="$PROJECT_DIR$/.idea/modules/-1869024185/android.flutter_stetho.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/-822316139/android.flutter_vlc_player.iml" filepath="$PROJECT_DIR$/.idea/modules/-822316139/android.flutter_vlc_player.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/246747714/android.hexcolor.iml" filepath="$PROJECT_DIR$/.idea/modules/246747714/android.hexcolor.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/915477214/android.in_app_purchase.iml" filepath="$PROJECT_DIR$/.idea/modules/915477214/android.in_app_purchase.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/1102310366/android.package_info.iml" filepath="$PROJECT_DIR$/.idea/modules/1102310366/android.package_info.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/801841223/android.path_provider.iml" filepath="$PROJECT_DIR$/.idea/modules/801841223/android.path_provider.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/-664619081/android.permission_handler.iml" filepath="$PROJECT_DIR$/.idea/modules/-664619081/android.permission_handler.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/112530746/android.shared_preferences.iml" filepath="$PROJECT_DIR$/.idea/modules/112530746/android.shared_preferences.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/-561692071/android.sqflite.iml" filepath="$PROJECT_DIR$/.idea/modules/-561692071/android.sqflite.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/1375544720/android.wakelock.iml" filepath="$PROJECT_DIR$/.idea/modules/1375544720/android.wakelock.iml" />
+    </modules>
+  </component>
+</project>

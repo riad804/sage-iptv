@@ -89,7 +89,7 @@ android {
 //    }
     defaultConfig {
         applicationId project.APP_ID
-        minSdkVersion 18
+        minSdkVersion 19
         targetSdkVersion 30
         versionCode project.VERSION_CODE
         versionName project.VERSION_NAME

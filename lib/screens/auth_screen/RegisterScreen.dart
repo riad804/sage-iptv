@@ -3,7 +3,6 @@ import 'dart:io';
 import 'package:flutter/material.dart';
 import 'package:mobile/repositories/Repositories.dart';
 import 'package:mobile/theme/Colors.dart' as Style;
-import 'package:flutter_svg/flutter_svg.dart';
 import 'package:mobile/utilities/constants.dart';
 
 import 'LoginScreen.dart';
@@ -45,10 +44,7 @@ class _RegisterScreenState extends State<RegisterScreen> {
                   right: 50,
                   bottom: 20,
                 ),
-                child: SvgPicture.asset(
-                  Constants.LOGO_NAME,
-                  semanticsLabel: 'Sage iptv Logo',
-                ),
+                child: Image.asset(Constants.LOGO_NAME),
               ),
               InputEmailField(
                 hintText: "E-mail",
